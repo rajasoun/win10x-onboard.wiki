@@ -14,3 +14,4 @@ wget -O- -q https://raw.githubusercontent.com/rajasoun/aws-toolz/main/all-in-one
 
 [Raja]
 Pls. check if Docker is Installed and It is Running. 
+
