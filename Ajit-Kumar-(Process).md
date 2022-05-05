@@ -27,7 +27,9 @@ Pls. check if Docker is Installed and It is Running.
 
 * continue the process . [**image attached**] - 
 <img width="577" alt="Screenshot 2022-05-05 at 12 50 15 AM" src="https://user-images.githubusercontent.com/102589729/166877772-0ff5c884-be23-4565-8a7f-62d1f8398dde.png">
-#### old Image Attached 
+
+* old Image Attached
+ 
 <img width="577" alt="Screenshot 2022-05-05 at 12 50 15 AM" src="https://user-images.githubusercontent.com/102589729/166810150-566be9fd-5461-48f0-b6b2-cb91f6dfff5b.png">
 
 #### Click on green button .
@@ -39,7 +41,7 @@ Pls. check if Docker is Installed and It is Running.
 
 
 
-##### Error  image Attached 
+##### Error old image Attached 
 
 <img width="577" alt="Screenshot 2022-05-05 at 12 55 35 AM" src="https://user-images.githubusercontent.com/102589729/166810823-af70b245-e793-4b6b-a9b3-b37c9d2d9841.png">
 
