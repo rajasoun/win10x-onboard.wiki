@@ -11,12 +11,12 @@ Laptop setup for Developer with Docker Desktop & Applications.
 | Pratim Sil    | Windows     | ❌             | ❌                        | ❌         | ❌        |
 | Rohini Gorige | Windows     | ❌             | ❌                        | ❌         | ❌        |
 
-
-
-✅ - DONE
-❌ - NOT DONE
-
 [1]: https://tbd
 [2]: https://github.com/rajasoun/win10x-onboard#1-prerequisites-checks
 [3]: https://github.com/rajasoun/win10x-onboard#2-setup
 [4]: https://github.com/rajasoun/win10x-onboard#3-test
+
+Legends
+- ✅ - DONE
+- ❌ - NOT DONE
+
