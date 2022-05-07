@@ -12,5 +12,5 @@ Follow steps in [README](https://github.com/rajasoun/win10x-onboard)
 
 
 
-> FYI: No need to copy & paste the README as-is :-) 
+> FYI: No need to copy & paste the README as-is 😄 
 
