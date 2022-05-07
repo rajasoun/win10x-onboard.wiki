@@ -1,18 +1,16 @@
-# Reset Windows:-
-## win10x-onboard:
-## Prerequisites
-* Open PowerShell as current user.
-* TIP: Search for ****Powershell ****in Windows Start Menu and open it.
-## Check Windows Version
-Check Windows 10 and Above
+# Prerequisites Checks
 
-Get-ComputerInfo | select WindowsProductName, WindowsVersion
-The output should contain one of the following
+Environment: Windows 
 
-Windoes 10 Pro,
-Windows 10 Enterprise and Education Edition
-Windows 11
-HyperV allows running Virtual Machine on Windows and its pre-requisites to run Docker
+Follow steps in [README](https://github.com/rajasoun/win10x-onboard)
 
-HyperV is supported only in above versions of Windows by default.
+**Suggested Format**
+
+1. Step(s) Executed 
+2. Screenshot of the Step(s) Executed
+   Pls capture the screenshot of how @Ajay did 
+
+
+
+> FYI: No need to copy & paste the README as-is :-) 
 
