@@ -4,11 +4,8 @@ Environment: Windows
 
 Follow steps in [README](https://github.com/rajasoun/win10x-onboard)
 
-# Steps Execution Summary
 
-**Suggested Format**
-
-## [Prerequisites Checks | Setup | Test]
+## [Prerequisites Checks | Setup | Test] (Pick One)
 
 1. Step Executed
 1. Output as a Screenshot
