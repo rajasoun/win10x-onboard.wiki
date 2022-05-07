@@ -16,7 +16,7 @@ Laptop setup for Developer with Docker Desktop & Applications.
 [3]: https://github.com/rajasoun/win10x-onboard#3-test
 [11]: https://github.com/rajasoun/win10x-onboard/wiki/Setup-Updates:-Ajith-Kumar
 [12]: https://github.com/rajasoun/win10x-onboard/wiki/Setup-Updates:-Manu-Hali
-[13]: 
+[13]: https://github.com/rajasoun/win10x-onboard/wiki/Status-Updates:-Pratim-Sil
 [14]: https://github.com/rajasoun/win10x-onboard/wiki/Status-Updates:--Rohini-Gorige
 
 Legends
