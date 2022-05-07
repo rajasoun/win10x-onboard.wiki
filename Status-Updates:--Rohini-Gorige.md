@@ -1,16 +1,12 @@
-# Prerequisites Checks
-
 Environment: Windows 
 
-Follow steps in [README](https://github.com/rajasoun/win10x-onboard)
+Reference: [README](https://github.com/rajasoun/win10x-onboard/blob/main/README.md)
 
 
-## [Prerequisites Checks | Setup | Test] (Pick One)
+## (Pick One) [Prerequisites Checks | Setup | Test] 
 
-1. Step Executed
-1. Output as a Screenshot
+Step Reference
+Output as a Screenshot
 
 > Refer [uploading an image to GitHub Wiki](https://github.com/rajasoun/win10x-onboard/wiki/Help:-GitHub-Wiki#uploading-image-to-wiki)
-   
-
 
