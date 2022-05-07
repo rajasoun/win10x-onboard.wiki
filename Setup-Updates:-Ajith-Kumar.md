@@ -2,6 +2,8 @@
 
 Environment: macOS
 
+For macOS Automated Setup - Refer [mac-onboard](https://github.com/rajasoun/mac-onboard) Repository
+
 # Steps Executed
 
 In Terminal 
