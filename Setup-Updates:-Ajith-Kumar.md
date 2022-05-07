@@ -1,6 +1,8 @@
 # Prerequisites Checks
 
-Environment: MacOs
+Environment: macOS
+
+# Steps Executed
 
 In Terminal 
 
