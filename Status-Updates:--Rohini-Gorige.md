@@ -2,9 +2,9 @@ Environment: Windows
 
 Reference: [README](https://github.com/rajasoun/win10x-onboard/blob/main/README.md)
 
-5. Test Setup
+# Test Setup
 
-Docker Test: Open Git Bash command prompt and output should contain Hello from Docker
+## Docker Test: Open Git Bash command prompt and output should contain Hello from Docker
 
 docker run --rm hello-world
 
@@ -31,3 +31,5 @@ wget -O- -q https://raw.githubusercontent.com/rajasoun/aws-toolz/main/all-in-one
 Note: **This is based upon the internet speed of your broadband**
 
 <img width="502" alt="wget resolution" src="https://user-images.githubusercontent.com/102786626/167293539-ee987588-3b91-47e1-9068-b9b02864407a.PNG">
+
+
