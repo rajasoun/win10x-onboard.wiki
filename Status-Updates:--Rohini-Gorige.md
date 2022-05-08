@@ -4,7 +4,7 @@ Reference: [README](https://github.com/rajasoun/win10x-onboard/blob/main/README.
 
 # Test Setup
 
-## Docker Test: Open Git Bash command prompt and output should contain Hello from Docker
+## Docker Test: ### Open Git Bash command prompt and output should contain Hello from Docker
 
 docker run --rm hello-world
 
