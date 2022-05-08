@@ -6,18 +6,17 @@ macOS Automated using [mac-onboard](https://github.com/rajasoun/mac-onboard) Rep
 
 ## Steps Executed
 
-In Terminal 
+**Step: [2.5.1] Setup - Test**
+
+Command Executed: 
 
 ```sh
 wget -O- -q https://raw.githubusercontent.com/rajasoun/aws-toolz/main/all-in-one/speed.sh | bash  
 ```
 
-**Output**
+Output:
 
 <img width="577" alt="Screenshot 2022-05-05 at 12 43 41 AM" src="https://user-images.githubusercontent.com/102589729/166809027-a1aabad2-d0e9-4853-9294-8bab8ae59637.png">
-
-[Raja]
-Pls. check if Docker is Installed and It is Running. 
 
 ## Update 
 ###  Mac-onboard -- All test pass 
