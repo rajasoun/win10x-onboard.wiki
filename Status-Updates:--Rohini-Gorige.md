@@ -5,11 +5,11 @@ Reference: [README](https://github.com/rajasoun/win10x-onboard/blob/main/README.
 # Test Setup
 
 ## Docker Test: 
-Open Git Bash command prompt and output should contain Hello from Docker
+1. Open Git Bash command prompt and output should contain Hello from Docker
 
 * docker run --rm hello-world
 
-Bash Test: Check the Speed of the Internet using Bash Script
+2. Bash Test: Check the Speed of the Internet using Bash Script
 
 * wget -O- -q https://raw.githubusercontent.com/rajasoun/aws-toolz/main/all-in-one/speed.sh | bash
 
