@@ -15,3 +15,5 @@ wget -O- -q https://raw.githubusercontent.com/rajasoun/aws-toolz/main/all-in-one
 ## If we get an error as command not found :
 
 <img width="474" alt="wget error" src="https://user-images.githubusercontent.com/102786626/167291490-e647867c-2568-40a0-97cd-bc6886b1a39b.PNG">
+
+Then download [wget.exe](https://eternallybored.org/misc/wget/) 
