@@ -9,10 +9,10 @@ macOS Automated using [mac-onboard](https://github.com/rajasoun/mac-onboard) Rep
 **Step: [2.1] Setup - Workspace**
 
 Command Executed: 
-* <img width="577" alt="Screenshot 2022-05-08 at 8 31 03 AM" src="https://user-images.githubusercontent.com/102589729/167280062-30a980de-9b5b-4826-990c-5424552725ac.png">
+
+* <img width="577" alt="Screenshot 2022-05-08 at 8 32 13 AM" src="https://user-images.githubusercontent.com/102589729/167280084-b4450286-cfeb-4d12-a2d2-e41846f3759a.png">
 
 Output:
-* <img width="577" alt="Screenshot 2022-05-08 at 8 32 13 AM" src="https://user-images.githubusercontent.com/102589729/167280084-b4450286-cfeb-4d12-a2d2-e41846f3759a.png">
 
 #### **ERROR occurred ** 
 * <img width="722" alt="Screenshot 2022-05-08 at 8 40 18 AM" src="https://user-images.githubusercontent.com/102589729/167280105-aed26eaa-3ecf-4b43-997d-81c6012c4c8d.png">
