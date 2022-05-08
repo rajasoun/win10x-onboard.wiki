@@ -24,6 +24,6 @@ wget -O- -q https://raw.githubusercontent.com/rajasoun/aws-toolz/main/all-in-one
 
 * Now open git bash command prompt and paste the below comment
 
-1. ## wget --version
+1. wget --version
 
 2. wget -O- -q https://raw.githubusercontent.com/rajasoun/aws-toolz/main/all-in-one/speed.sh | bash
