@@ -2,11 +2,16 @@ Environment: Windows
 
 Reference: [README](https://github.com/rajasoun/win10x-onboard/blob/main/README.md)
 
+5. Test Setup
 
-## (Pick One) [Prerequisites Checks | Setup | Test] 
+Docker Test: Open Git Bash command prompt and output should contain Hello from Docker
 
-Step Reference
-Output as a Screenshot
+docker run --rm hello-world
 
-> Refer [uploading an image to GitHub Wiki](https://github.com/rajasoun/win10x-onboard/wiki/Help:-GitHub-Wiki#uploading-image-to-wiki)
+Bash Test: Check the Speed of the Internet using Bash Script
 
+wget -O- -q https://raw.githubusercontent.com/rajasoun/aws-toolz/main/all-in-one/speed.sh | bash
+
+##If we get an error as command not found
+
+<img width="474" alt="wget error" src="https://user-images.githubusercontent.com/102786626/167291490-e647867c-2568-40a0-97cd-bc6886b1a39b.PNG">
