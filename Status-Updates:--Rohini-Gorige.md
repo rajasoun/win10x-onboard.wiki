@@ -20,7 +20,7 @@ wget -O- -q https://raw.githubusercontent.com/rajasoun/aws-toolz/main/all-in-one
 
 * Open file explorer - Program files - git - mingw64 - bin
 
-* Open file explorer (open in new windows) - downloads - wget (right click on wget)("cut" the file and paste in bin(the above opened window) )
+* Open file explorer (open in new windows) - downloads - wget (right click on wget) ("cut" the file and paste it in the above opened window "bin"))
 
 * Now open git bash command prompt and paste the below comment
 
