@@ -16,4 +16,14 @@ wget -O- -q https://raw.githubusercontent.com/rajasoun/aws-toolz/main/all-in-one
 
 <img width="474" alt="wget error" src="https://user-images.githubusercontent.com/102786626/167291490-e647867c-2568-40a0-97cd-bc6886b1a39b.PNG">
 
-Then download [wget.exe](https://eternallybored.org/misc/wget/) 
+* Then download [wget.exe](https://eternallybored.org/misc/wget/) 
+
+* Open file explorer - Program files - git - mingw64 - bin
+
+* Open file explorer (open in new windows) - downloads - wget (right click on wget)("cut" the file and paste in bin(the above opened window) )
+
+* Now open git bash command prompt and paste the below comment
+
+1. ## wget --version
+
+2. wget -O- -q https://raw.githubusercontent.com/rajasoun/aws-toolz/main/all-in-one/speed.sh | bash
