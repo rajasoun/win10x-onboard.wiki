@@ -29,7 +29,7 @@ Output:
 
 <img width="577" alt="Screenshot 2022-05-05 at 12 43 41 AM" src="https://user-images.githubusercontent.com/102589729/166809027-a1aabad2-d0e9-4853-9294-8bab8ae59637.png">
 
-## Docker Desktop 
+# Docker Desktop 
 
 Configuration:
 
