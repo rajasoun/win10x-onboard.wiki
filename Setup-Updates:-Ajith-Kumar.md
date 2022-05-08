@@ -22,6 +22,25 @@ Configuration:
 
 <img width="722" alt="Screenshot 2022-05-08 at 8 32 43 AM" src="https://user-images.githubusercontent.com/102589729/167279982-9469e1e9-5fc6-494a-b596-92a3815a8490.png">
 
+###  UPDATE - sun 8 may. 11.03
+*Afert trying  at buildkit ==0 (False)--it worked. 
+
+#### Again trying Buildkit ==1 (True ) It fails-
+* Run command -`wget -O- -q https://raw.githubusercontent.com/rajasoun/common-lib/main/docker/clean.sh | bash `
+
+
+<img width="570" alt="Screenshot 2022-05-08 at 10 56 49 AM" src="https://user-images.githubusercontent.com/102589729/167283553-58811b5d-3ea5-4b13-8a31-46d1bb8aec80.png">
+
+
+
+* Change buildkit==true 
+
+<img width="845" alt="Screenshot 2022-05-08 at 10 57 39 AM" src="https://user-images.githubusercontent.com/102589729/167283502-a3d758fa-55c2-44d6-9c6d-c8106ac8f762.png">
+
+* Run Command - `docker run --rm  hello-world  `
+
+<img width="845" alt="Screenshot 2022-05-08 at 10 59 37 AM" src="https://user-images.githubusercontent.com/102589729/167283468-885bacd0-19a0-4e21-99e3-b6fb2494a880.png">
+
 
 
 
