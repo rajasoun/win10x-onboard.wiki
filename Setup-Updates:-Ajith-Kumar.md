@@ -27,7 +27,7 @@ Pls. check if Docker is Installed and It is Running.
 
 <img width="722" alt="Screenshot 2022-05-08 at 8 32 43 AM" src="https://user-images.githubusercontent.com/102589729/167279982-9469e1e9-5fc6-494a-b596-92a3815a8490.png">
 
-### Was-cost-hub 
+### AWS-cost-hub 
 #### Pre-Requisites
 * <img width="577" alt="Screenshot 2022-05-08 at 8 31 03 AM" src="https://user-images.githubusercontent.com/102589729/167280062-30a980de-9b5b-4826-990c-5424552725ac.png">
 
