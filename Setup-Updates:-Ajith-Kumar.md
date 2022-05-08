@@ -14,7 +14,6 @@ Command Executed:
 
 Output:
 
-#### **ERROR occurred ** 
 * <img width="722" alt="Screenshot 2022-05-08 at 8 40 18 AM" src="https://user-images.githubusercontent.com/102589729/167280105-aed26eaa-3ecf-4b43-997d-81c6012c4c8d.png">
 
 
