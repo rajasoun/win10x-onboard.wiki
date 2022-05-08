@@ -30,11 +30,9 @@ Output:
 
 <img width="577" alt="Screenshot 2022-05-05 at 12 43 41 AM" src="https://user-images.githubusercontent.com/102589729/166809027-a1aabad2-d0e9-4853-9294-8bab8ae59637.png">
 
-## Update 
-###  Mac-onboard -- All test pass 
+## Docker Desktop 
 
-
-* docker configured as suggested. 
+Configuration:
 
 <img width="722" alt="Screenshot 2022-05-08 at 8 32 43 AM" src="https://user-images.githubusercontent.com/102589729/167279982-9469e1e9-5fc6-494a-b596-92a3815a8490.png">
 
