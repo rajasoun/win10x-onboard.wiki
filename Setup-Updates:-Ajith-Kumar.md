@@ -41,6 +41,10 @@ Configuration:
 
 <img width="845" alt="Screenshot 2022-05-08 at 10 59 37 AM" src="https://user-images.githubusercontent.com/102589729/167283468-885bacd0-19a0-4e21-99e3-b6fb2494a880.png">
 
+* 
+<img width="845" alt="Screenshot 2022-05-08 at 11 00 19 AM" src="https://user-images.githubusercontent.com/102589729/167283596-b9017d99-2d29-4522-9d98-68ce26e332ad.png">
+* 
+<img width="845" alt="Screenshot 2022-05-08 at 11 01 42 AM" src="https://user-images.githubusercontent.com/102589729/167283597-86c163b5-4e62-4c7e-8b39-d425a11c5e6b.png">
 
 
 
