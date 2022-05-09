@@ -14,6 +14,8 @@ In macOS Terminal Window, Run Prerequisites Checks for Docker
 
 `./assist.sh speed-test`
 
+
+
 * Output
 
 <img width="561" alt="Screenshot 2022-05-09 at 7 04 31 PM" src="https://user-images.githubusercontent.com/102589729/167423685-d1f6f3bf-f5e4-4945-b6d0-a5fc1495e7a8.png">
@@ -33,5 +35,19 @@ In macOS Terminal Window, Run Prerequisites Checks for Docker
 <img width="1297" alt="Screenshot 2022-05-09 at 8 37 38 PM" src="https://user-images.githubusercontent.com/102589729/167439944-094de445-ec00-4c07-9a7d-c93cbab42743.png">
 
 
+##### *  Docker Decktop for MAC
+In macOS Terminal Window, Run Prerequisites Checks for Docker Desktop Installation
 
+`./assist.sh pre-checks`
+
+
+<img width="609" alt="Screenshot 2022-05-09 at 8 43 52 PM" src="https://user-images.githubusercontent.com/102589729/167441556-722faf7f-0f99-4b39-a158-e07606d17797.png">
+
+
+##### *  SpeedTest via Docker
+In macOS Terminal Window, Run Prerequisites Checks for Docker
+
+`./assist.sh speed-test`
+
+<img width="609" alt="Screenshot 2022-05-09 at 8 49 15 PM" src="https://user-images.githubusercontent.com/102589729/167442226-26004ce3-0698-4e7b-b2cd-118f9f85aa4b.png">
 
