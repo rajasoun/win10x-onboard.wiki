@@ -207,6 +207,23 @@ In macOS Terminal Window, Run following commands for workspace setup
  
 <img width="584" alt="Screenshot 2022-05-10 at 12 46 40 AM" src="https://user-images.githubusercontent.com/102589729/167481779-29b5825b-e15b-47d5-bd94-c4ca0f20fe84.png">
 
+### 3 Configure gpg, pass and aws-vault
+
+* 3.1 command Run ` generate_gpg_keys` 
+
+<img width="584" alt="Screenshot 2022-05-10 at 12 54 18 AM" src="https://user-images.githubusercontent.com/102589729/167483549-cba41092-1de5-4710-9f3e-464f13de24ad.png">
+
+* 3.2  command run  
+
+ ```
+$ gpg2 --list-keys
+$ init_pass_store
+
+```
+
+<img width="584" alt="Screenshot 2022-05-10 at 12 55 04 AM" src="https://user-images.githubusercontent.com/102589729/167483728-f57f5ffa-570e-40cb-86b2-7cb21b1fa4f3.png">
+
+
 
 
 
