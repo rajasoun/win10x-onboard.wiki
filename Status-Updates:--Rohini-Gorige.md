@@ -6,8 +6,9 @@ Reference: [README](https://github.com/rajasoun/win10x-onboard/blob/main/README.
 
 ## Docker Test: 
 1. Open Git Bash command prompt and output should contain Hello from Docker
-
-* ''' docker run --rm hello-world '''
+'''
+docker run --rm hello-world
+'''
 
 2. Bash Test: Check the Speed of the Internet using Bash Script
 
