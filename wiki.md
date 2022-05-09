@@ -20,9 +20,13 @@ systeminfo
 
 * If HyperV is Disable: 
 
+Output:
+
 <img width="577" alt="hyper v disable" src="https://user-images.githubusercontent.com/102786626/167389915-5613d485-f0ef-4c17-b098-d7edfcb45edb.PNG">
 
 * If HyperV is Enable:
+
+Output:
 
 <img width="577" alt="HyperV enable" src="https://user-images.githubusercontent.com/102786626/167391129-786fd60a-94d8-4d40-a77e-286c18f2e277.PNG">
 
@@ -32,23 +36,36 @@ systeminfo
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope currentuser
 ```
 
+Output:
+
 <img width="600" alt="workspace 1" src="https://user-images.githubusercontent.com/102786626/167391826-faaec586-2d48-42ec-bcff-dd8a76119ccd.PNG">
 
+```
 iwr -useb https://raw.githubusercontent.com/rajasoun/win10x-onboard/main/e2e.ps1 | iex
+```
+
+Output:
 
 ```
 cd ~\workspace
 ```
+
+Output:
+
 <img width="423" alt="workspace 2" src="https://user-images.githubusercontent.com/102786626/167403771-911f3158-46d7-41be-b1ad-627426d424b4.PNG">
 
 ```
 git clone https://github.com/rajasoun/win10x-onboard
 ```
+Output:
+
 ![image](https://user-images.githubusercontent.com/102786626/167404036-335a01db-2ece-4c38-96f1-a2a87140167d.png)
 
 ```
 cd win10x-onboard
 ```
+Output:
+
 ![image](https://user-images.githubusercontent.com/102786626/167404210-0b3189b1-1939-4a4c-8099-47fb662ba11c.png)
 
 
