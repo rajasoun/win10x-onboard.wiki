@@ -18,7 +18,6 @@ In macOS Terminal Window, Run Prerequisites Checks for Docker
 
 <img width="561" alt="Screenshot 2022-05-09 at 7 04 31 PM" src="https://user-images.githubusercontent.com/102589729/167423685-d1f6f3bf-f5e4-4945-b6d0-a5fc1495e7a8.png">
 
-
 #### 1. Prerequisites Checks(with the Docker Desktop)
 
 #### * Downloading Docker 
