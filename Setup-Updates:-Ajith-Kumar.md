@@ -69,6 +69,24 @@ In macOS Terminal Window, Run following commands for workspace setup
 <img width="591" alt="Screenshot 2022-05-09 at 9 03 59 PM" src="https://user-images.githubusercontent.com/102589729/167445192-8b7bc009-12c2-48ea-8a37-043dbee6313e.png">
 
 
+* Command run  
+
+`git clone https://github.com/rajasoun/mac-onboard`
+
+`cd workspace`
+
+<img width="591" alt="Screenshot 2022-05-09 at 9 18 29 PM" src="https://user-images.githubusercontent.com/102589729/167451793-1f99ed88-2ae9-48ac-a126-94685797e46e.png">
+
+
+### TEARDOWN 
+
+* command 
+
+`./assist.sh teardown`
+
+
+<img width="591" alt="Screenshot 2022-05-09 at 10 48 28 PM" src="https://user-images.githubusercontent.com/102589729/167463257-c2b53d7d-5274-410b-814b-1995bdba9d51.png">
+
 
 
 
