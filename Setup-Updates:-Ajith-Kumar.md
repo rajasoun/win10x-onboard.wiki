@@ -120,11 +120,11 @@ In macOS Terminal Window, Run following commands for workspace setup
 <img width="591" alt="Screenshot 2022-05-09 at 11 08 45 PM" src="https://user-images.githubusercontent.com/102589729/167466215-08717eb1-7c3b-468c-89a3-ce480ffcd4d5.png">
 
 
-* Installing wget 
+* Installing wget  **manual steps**
 
 `brew install wget` 
 
-* Again run  
+* Again run  **manual steps**
 
 `./assist.sh test `
 
