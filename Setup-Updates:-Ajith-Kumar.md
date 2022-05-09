@@ -137,11 +137,40 @@ In macOS Terminal Window, Run following commands for workspace setup
 
 
 ### TEST FINAL 
-* command 
+* 3.1 End to end command 
 
 `./assist.sh test` 
 
 <img width="591" alt="Screenshot 2022-05-09 at 11 25 05 PM" src="https://user-images.githubusercontent.com/102589729/167468931-2fda78ff-54fa-4f40-b056-5229ff5b3b66.png">
+
+* 3.2 Sharing  Test output 
+
+* 3.2.1 `script log.txt ./assist.sh teardown`
+
+<img width="591" alt="Screenshot 2022-05-09 at 11 52 46 PM" src="https://user-images.githubusercontent.com/102589729/167473648-ed15885a-ed7a-469c-88e0-c8fee370e180.png">
+
+* 3.2.2 `script log.txt ./assist.sh setup`
+
+<img width="591" alt="Screenshot 2022-05-09 at 11 51 32 PM" src="https://user-images.githubusercontent.com/102589729/167473905-698cb0b7-de52-4cff-a061-575e43cd1a67.png">
+
+* 3.2.3 `script log.txt ./assist.sh test `
+
+<img width="591" alt="Screenshot 2022-05-09 at 11 51 17 PM" src="https://user-images.githubusercontent.com/102589729/167474046-a96db6d4-1317-4ff1-bafa-e55d9f724a34.png">
+
+* 3.2.3 `script log.txt ./assist.sh pre-checks`
+
+<img width="591" alt="Screenshot 2022-05-09 at 11 51 02 PM" src="https://user-images.githubusercontent.com/102589729/167474150-3f4b73d7-6693-4d11-bac0-0806dbacf4e0.png">
+
+
+* 3.2.4 `script log.txt ./assist.sh speed-test`
+
+<img width="591" alt="Screenshot 2022-05-09 at 11 50 42 PM" src="https://user-images.githubusercontent.com/102589729/167474265-a5e72897-082a-45f5-b930-353686753df2.png">
+
+*3.2.4. ` script log.txt ./assist.sh check`
+
+<img width="591" alt="Screenshot 2022-05-09 at 11 53 11 PM" src="https://user-images.githubusercontent.com/102589729/167474442-e027c451-dbdd-41cf-b425-f8431eba509b.png">
+
+
 
 
 
