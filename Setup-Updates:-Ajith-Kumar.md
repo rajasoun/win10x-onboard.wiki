@@ -136,6 +136,9 @@ In macOS Terminal Window, Run following commands for workspace setup
 <img width="591" alt="Screenshot 2022-05-09 at 11 22 41 PM" src="https://user-images.githubusercontent.com/102589729/167468616-cbcde0b4-44f8-442a-929b-696b4e1b9d39.png">
 
 
+### TEST FINAL 
+* command 
+
 `./assist.sh test` 
 
 <img width="591" alt="Screenshot 2022-05-09 at 11 25 05 PM" src="https://user-images.githubusercontent.com/102589729/167468931-2fda78ff-54fa-4f40-b056-5229ff5b3b66.png">
