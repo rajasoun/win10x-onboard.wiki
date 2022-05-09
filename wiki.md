@@ -34,11 +34,21 @@ Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope currentuser
 
 iwr -useb https://raw.githubusercontent.com/rajasoun/win10x-onboard/main/e2e.ps1 | iex
 
+```
 cd ~\workspace
+```
+<img width="423" alt="workspace 2" src="https://user-images.githubusercontent.com/102786626/167403771-911f3158-46d7-41be-b1ad-627426d424b4.PNG">
 
+```
 git clone https://github.com/rajasoun/win10x-onboard
+```
+![image](https://user-images.githubusercontent.com/102786626/167404036-335a01db-2ece-4c38-96f1-a2a87140167d.png)
 
+```
 cd win10x-onboard
+```
+![image](https://user-images.githubusercontent.com/102786626/167404210-0b3189b1-1939-4a4c-8099-47fb662ba11c.png)
+
 
 Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
 Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
