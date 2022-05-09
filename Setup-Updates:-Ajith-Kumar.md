@@ -1,5 +1,5 @@
-### Referring To [MAC-ONBOARD](https://github.com/rajasoun/mac-onboard)
-#### 1. Prerequisites Checks(without Downloading the Docker Desktop)
+## Referring To [MAC-ONBOARD](https://github.com/rajasoun/mac-onboard)
+### 1. Prerequisites Checks(without Downloading the Docker Desktop)
 #### 1.1. Docker Decktop for MAC
 In macOS Terminal Window, Run Prerequisites Checks for Docker Desktop Installation
 
@@ -35,7 +35,7 @@ In macOS Terminal Window, Run Prerequisites Checks for Docker
 <img width="1297" alt="Screenshot 2022-05-09 at 8 37 38 PM" src="https://user-images.githubusercontent.com/102589729/167439944-094de445-ec00-4c07-9a7d-c93cbab42743.png">
 
 
-##### *  Docker Decktop for MAC
+#### *  Docker Decktop for MAC
 In macOS Terminal Window, Run Prerequisites Checks for Docker Desktop Installation
 
 `./assist.sh pre-checks`
@@ -44,10 +44,34 @@ In macOS Terminal Window, Run Prerequisites Checks for Docker Desktop Installati
 <img width="609" alt="Screenshot 2022-05-09 at 8 43 52 PM" src="https://user-images.githubusercontent.com/102589729/167441556-722faf7f-0f99-4b39-a158-e07606d17797.png">
 
 
-##### *  SpeedTest via Docker
+#### *  SpeedTest via Docker
 In macOS Terminal Window, Run Prerequisites Checks for Docker
 
 `./assist.sh speed-test`
 
 <img width="609" alt="Screenshot 2022-05-09 at 8 49 15 PM" src="https://user-images.githubusercontent.com/102589729/167442226-26004ce3-0698-4e7b-b2cd-118f9f85aa4b.png">
+
+### 2. Setup
+
+#### 2.1 Workspace & Applications
+In macOS Terminal Window, Run following commands for workspace setup
+
+`mkdir workspace`
+`cd workspace`
+
+
+<img width="586" alt="Screenshot 2022-05-09 at 8 55 14 PM" src="https://user-images.githubusercontent.com/102589729/167443474-358f4092-e2a9-4b4d-876b-08393d7adcb8.png">
+
+`git clone https://github.com/rajasoun/mac-onboard`
+
+* ASKING TO INSTALL GIT
+
+<img width="591" alt="Screenshot 2022-05-09 at 9 03 59 PM" src="https://user-images.githubusercontent.com/102589729/167445192-8b7bc009-12c2-48ea-8a37-043dbee6313e.png">
+
+
+
+
+
+
+
 
