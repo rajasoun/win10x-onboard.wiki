@@ -15,7 +15,7 @@ Output:
 
 
 
-2. HyperV is Enabled
+**Step: [1.2] HyperV is Enabled
 
 * If HyperV is Disable: 
 
