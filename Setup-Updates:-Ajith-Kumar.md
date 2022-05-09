@@ -172,11 +172,15 @@ In macOS Terminal Window, Run following commands for workspace setup
 <img width="591" alt="Screenshot 2022-05-09 at 11 53 11 PM" src="https://user-images.githubusercontent.com/102589729/167474442-e027c451-dbdd-41cf-b425-f8431eba509b.png">
 
 
-#  AWS - COST - HUB 
+#  AWS - COST - HUB  Referring to  [AWS-COST-HUB README.md](https://github.com/rajasoun/aws-cost-hub/blob/main/README.md)
 
 ### 1. Pre-Requisites
 
+` wget -O- -q https://raw.githubusercontent.com/rajasoun/aws-toolz/main/all-in-one/speed.sh | bash`
 
+
+
+<img width="591" alt="Screenshot 2022-05-10 at 12 17 37 AM" src="https://user-images.githubusercontent.com/102589729/167477033-4225753e-2cea-4271-9be1-7834f8f22615.png">
 
 
 
