@@ -188,9 +188,10 @@ In macOS Terminal Window, Run following commands for workspace setup
 * Open Terminal .
 * Clone Repo 
 
-``` git clone https://github.com/rajasoun/aws-cost-hub
-cd aws-cost-hub
-code .```
+ ``` git clone https://github.com/rajasoun/aws-cost-hub
+ cd aws-cost-hub
+ code .
+```
 
 <img width="591" alt="Screenshot 2022-05-10 at 12 27 18 AM" src="https://user-images.githubusercontent.com/102589729/167479122-3a4bb53b-7ee7-410e-9e7d-3eb4617e845a.png">
 
