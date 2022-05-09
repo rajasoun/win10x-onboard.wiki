@@ -224,6 +224,14 @@ $ init_pass_store
 <img width="584" alt="Screenshot 2022-05-10 at 12 55 04 AM" src="https://user-images.githubusercontent.com/102589729/167483728-f57f5ffa-570e-40cb-86b2-7cb21b1fa4f3.png">
 
 
+* 3.3 Configure aws-vault through wrapper  command run - `$ aws-env`
+
+<img width="584" alt="Screenshot 2022-05-10 at 1 09 47 AM" src="https://user-images.githubusercontent.com/102589729/167485261-18cb6e06-295f-4aa2-9737-8a3526019a91.png">
+
+
+
+
+
 
 
 
