@@ -67,7 +67,8 @@ Output:
 
 ```
 cd win10x-onboard
-```\
+```
+
 Output:
 
 ![image](https://user-images.githubusercontent.com/102786626/167404210-0b3189b1-1939-4a4c-8099-47fb662ba11c.png)
