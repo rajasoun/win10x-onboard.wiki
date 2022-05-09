@@ -73,3 +73,26 @@ Output:
 Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
 Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
 Invoke-Pester src\lib\Apps.Installer.Tests.ps1 -Output Detailed
+
+Docker Test:
+Open Git Bash command prompt and output should contain Hello from Docker
+docker run --rm hello-world
+Bash Test: Check the Speed of the Internet using Bash Script
+wget -O- -q https://raw.githubusercontent.com/rajasoun/aws-toolz/main/all-in-one/speed.sh | bash
+If we get an error as command not found :
+wget error
+Then download wget.exe
+
+Open file explorer - Program files - git - mingw64 - bin
+
+Open file explorer (open in new windows) - downloads - wget (right click on wget) ("cut" the file and paste it in the above opened window "bin"))
+
+Now open git bash command prompt and paste the below comment
+
+wget --version
+
+wget -O- -q https://raw.githubusercontent.com/rajasoun/aws-toolz/main/all-in-one/speed.sh | bash
+
+Note: This is based upon the internet speed of your broadband
+
+wget resolution
