@@ -92,5 +92,49 @@ In macOS Terminal Window, Run following commands for workspace setup
 
 * command 
 
-`./assists.sh setup
+`./assist.sh setup
+
+
+<img width="591" alt="Screenshot 2022-05-09 at 11 00 48 PM" src="https://user-images.githubusercontent.com/102589729/167465051-fecdd213-6b4c-4348-8b0e-4a7fff7e3d27.png">
+
+* command 
+
+`./assist.sh test` 
+
+<img width="591" alt="Screenshot 2022-05-09 at 11 03 46 PM" src="https://user-images.githubusercontent.com/102589729/167465510-12e20a4b-9828-4df3-aa89-3a939b8930db.png">
+
+* home brew path set command - **MANUAL STEPS**
+
+`echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/air-mac/.zprofile`
+
+`eval "$(/opt/homebrew/bin/brew shellenv)"`
+
+
+<img width="591" alt="Screenshot 2022-05-09 at 11 05 09 PM" src="https://user-images.githubusercontent.com/102589729/167466026-51391f5e-f731-4c8c-822a-181c8c6a41f3.png">
+
+
+* Again run  
+
+`./assist.sh test `
+
+<img width="591" alt="Screenshot 2022-05-09 at 11 08 45 PM" src="https://user-images.githubusercontent.com/102589729/167466215-08717eb1-7c3b-468c-89a3-ce480ffcd4d5.png">
+
+
+* Installing wget 
+
+`brew install wget` 
+
+* Again run  
+
+`./assist.sh test `
+
+<img width="591" alt="Screenshot 2022-05-09 at 11 12 07 PM" src="https://user-images.githubusercontent.com/102589729/167468540-ed465c00-c074-4472-9bb1-6351034e9165.png">
+
+
+`./assist.sh setup `
+
+<img width="591" alt="Screenshot 2022-05-09 at 11 22 41 PM" src="https://user-images.githubusercontent.com/102589729/167468616-cbcde0b4-44f8-442a-929b-696b4e1b9d39.png">
+
+
+
 
