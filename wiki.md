@@ -28,7 +28,9 @@ systeminfo
 
 **Step: [2.1] Workspace & Applications**
 
+```
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope currentuser
+```
 
 <img width="600" alt="workspace 1" src="https://user-images.githubusercontent.com/102786626/167391826-faaec586-2d48-42ec-bcff-dd8a76119ccd.PNG">
 
