@@ -167,9 +167,16 @@ In macOS Terminal Window, Run following commands for workspace setup
 
 <img width="591" alt="Screenshot 2022-05-09 at 11 50 42 PM" src="https://user-images.githubusercontent.com/102589729/167474265-a5e72897-082a-45f5-b930-353686753df2.png">
 
-*3.2.4. ` script log.txt ./assist.sh check`
+* 3.2.4. ` script log.txt ./assist.sh check`
 
 <img width="591" alt="Screenshot 2022-05-09 at 11 53 11 PM" src="https://user-images.githubusercontent.com/102589729/167474442-e027c451-dbdd-41cf-b425-f8431eba509b.png">
+
+
+#  AWS - COST - HUB 
+
+### 1. Pre-Requisites
+
+
 
 
 
