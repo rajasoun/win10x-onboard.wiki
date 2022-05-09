@@ -78,7 +78,7 @@ In macOS Terminal Window, Run following commands for workspace setup
 <img width="591" alt="Screenshot 2022-05-09 at 9 18 29 PM" src="https://user-images.githubusercontent.com/102589729/167451793-1f99ed88-2ae9-48ac-a126-94685797e46e.png">
 
 
-### TEARDOWN 
+#### 2.2 TEARDOWN 
 
 * command 
 
@@ -88,8 +88,9 @@ In macOS Terminal Window, Run following commands for workspace setup
 <img width="591" alt="Screenshot 2022-05-09 at 10 48 28 PM" src="https://user-images.githubusercontent.com/102589729/167463257-c2b53d7d-5274-410b-814b-1995bdba9d51.png">
 
 
+#### SETUP 2.3
 
+* command 
 
-
-
+`./assists.sh setup
 
