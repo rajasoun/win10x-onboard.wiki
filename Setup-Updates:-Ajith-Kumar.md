@@ -198,3 +198,15 @@ In macOS Terminal Window, Run following commands for workspace setup
 <img width="578" alt="Screenshot 2022-05-10 at 12 30 09 AM" src="https://user-images.githubusercontent.com/102589729/167479138-cc77b09e-64e7-43aa-8ef3-ca6eb066bf71.png">
 
 
+* Command run `/workspaces/tests/system/e2e_tests.sh` in the VSCODE terminal .
+
+<img width="868" alt="Screenshot 2022-05-10 at 12 44 05 AM" src="https://user-images.githubusercontent.com/102589729/167481403-33048561-6715-4b7c-bafe-f6e682cfaffe.png">
+
+* command run ` ci-cd config-prerequisite  ` In vs code terminal
+
+ 
+<img width="584" alt="Screenshot 2022-05-10 at 12 46 40 AM" src="https://user-images.githubusercontent.com/102589729/167481779-29b5825b-e15b-47d5-bd94-c4ca0f20fe84.png">
+
+
+
+
