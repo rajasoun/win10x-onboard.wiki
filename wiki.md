@@ -14,9 +14,9 @@ Output:
 
 **Step: [1.2] HyperV is Enabled**
 
-'''
+```
 systeminfo
-'''
+```
 
 * If HyperV is Disable: 
 
