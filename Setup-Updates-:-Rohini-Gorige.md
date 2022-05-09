@@ -46,6 +46,9 @@ iwr -useb https://raw.githubusercontent.com/rajasoun/win10x-onboard/main/e2e.ps1
 
 Output:
 
+<img width="594" alt="123" src="https://user-images.githubusercontent.com/102786626/167414756-706c8840-a769-4151-b50a-6ad3a1ea1d1b.PNG">
+
+
 ```
 cd ~\workspace
 ```
@@ -60,7 +63,7 @@ git clone https://github.com/rajasoun/win10x-onboard
 
 Output:
 
-![image](https://user-images.githubusercontent.com/102786626/167404036-335a01db-2ece-4c38-96f1-a2a87140167d.png)
+<img width="564" alt="gitclone" src="https://user-images.githubusercontent.com/102786626/167414085-12fecf0c-1fa1-4da3-ad90-cca24844f110.PNG">
 
 ```
 cd win10x-onboard
@@ -70,9 +73,30 @@ Output:
 ![image](https://user-images.githubusercontent.com/102786626/167404210-0b3189b1-1939-4a4c-8099-47fb662ba11c.png)
 
 
+```
 Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
+```
+
+Output: 
+
+![image](https://user-images.githubusercontent.com/102786626/167415423-d6fa8618-aecc-4faa-8e05-af6371a4023b.png)
+
+```
 Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
+```
+
+Output:
+<img width="573" alt="21" src="https://user-images.githubusercontent.com/102786626/167415710-70609122-c19a-4494-b1ce-ee0460e0b642.PNG">
+
+
+```
 Invoke-Pester src\lib\Apps.Installer.Tests.ps1 -Output Detailed
+```
+
+Output:
+<img width="555" alt="22" src="https://user-images.githubusercontent.com/102786626/167415877-67c61b21-46aa-4872-977d-78efd9d951ec.PNG">
+
+
 
 
 ## Test Setup
