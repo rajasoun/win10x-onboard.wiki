@@ -30,6 +30,7 @@ In macOS Terminal Window, Run Prerequisites Checks for Docker
 
 ###### * Changing the buildit == false
 
+<img width="1297" alt="Screenshot 2022-05-09 at 8 37 38 PM" src="https://user-images.githubusercontent.com/102589729/167439944-094de445-ec00-4c07-9a7d-c93cbab42743.png">
 
 
 
