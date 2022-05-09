@@ -20,3 +20,16 @@ Output:
 
 > Refer [uploading an image to GitHub Wiki](https://github.com/rajasoun/win10x-onboard/wiki/Help:-GitHub-Wiki#uploading-image-to-wiki)
 
+**Step: [1.2] Hyper-V is Enabled**
+
+command Executed:
+
+```
+systeminfo
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/94919578/167387898-6b874cbe-9e7f-4fd0-8bf7-4f4e9b8ee6ec.png)
+
+
