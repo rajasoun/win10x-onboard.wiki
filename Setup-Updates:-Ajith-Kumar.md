@@ -183,7 +183,17 @@ In macOS Terminal Window, Run following commands for workspace setup
 <img width="591" alt="Screenshot 2022-05-10 at 12 17 37 AM" src="https://user-images.githubusercontent.com/102589729/167477033-4225753e-2cea-4271-9be1-7834f8f22615.png">
 
 
+### 2. DEVELOPNMENT SETUP  
 
+* Open Terminal .
+* Clone Repo 
 
+``` git clone https://github.com/rajasoun/aws-cost-hub
+cd aws-cost-hub
+code .```
+
+<img width="591" alt="Screenshot 2022-05-10 at 12 27 18 AM" src="https://user-images.githubusercontent.com/102589729/167479122-3a4bb53b-7ee7-410e-9e7d-3eb4617e845a.png">
+
+<img width="578" alt="Screenshot 2022-05-10 at 12 30 09 AM" src="https://user-images.githubusercontent.com/102589729/167479138-cc77b09e-64e7-43aa-8ef3-ca6eb066bf71.png">
 
 
