@@ -1,6 +1,19 @@
+## Prerequisites Checks 
+
+**Step: [1.1] Windows Version**
+
+Command Executed: 
+
+```
+Get-ComputerInfo | select WindowsProductName, WindowsVersion
+```
+
+Output:
+<img width="445" alt="windows version" src="https://user-images.githubusercontent.com/102786626/167389714-3ba822b9-b110-40fe-9da7-19f8d7d1e5c8.PNG">
+
 1. Windows Version
 
-<img width="445" alt="windows version" src="https://user-images.githubusercontent.com/102786626/167389714-3ba822b9-b110-40fe-9da7-19f8d7d1e5c8.PNG">
+
 
 2. HyperV is Enabled
 
