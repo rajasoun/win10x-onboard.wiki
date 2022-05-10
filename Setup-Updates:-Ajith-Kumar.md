@@ -19,7 +19,7 @@ command:
 git clone https://github.com/rajasoun/mac-onboard
 ```
 
- ASKING TO INSTALL GIT:
+ASKING TO INSTALL GIT:
 
 
 <img width="591" alt="Screenshot 2022-05-09 at 9 03 59 PM" src="https://user-images.githubusercontent.com/102589729/167445192-8b7bc009-12c2-48ea-8a37-043dbee6313e.png">
@@ -66,7 +66,7 @@ output:
 
 <img width="584" alt="Screenshot 2022-05-10 at 12 30 17 PM" src="https://user-images.githubusercontent.com/102589729/167567871-5e978380-4e26-47dd-9d9c-9675ca010702.png">
 
-**SpeedTest via Docker**
+**STEP [1.3] SpeedTest via Docker**
 
 command:
 
