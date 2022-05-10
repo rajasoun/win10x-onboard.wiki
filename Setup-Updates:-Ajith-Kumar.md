@@ -2,7 +2,7 @@
 
 ## Prerequisites Checks 
 
-**Step: [1.1] Workspace**
+**STEP 1.1 Workspace**
 
 ```
 mkdir workspace
@@ -61,6 +61,8 @@ In macOS Terminal Window, Run Prerequisites Checks for Docker Desktop Installati
 <img width="1297" alt="Screenshot 2022-05-09 at 8 14 07 PM" src="https://user-images.githubusercontent.com/102589729/167435346-739e4591-1803-4f3e-9baf-032f36a19e52.png">
 
 **Changing the buildit == false**
+
+* output
 
 <img width="1297" alt="Screenshot 2022-05-09 at 8 37 38 PM" src="https://user-images.githubusercontent.com/102589729/167439944-094de445-ec00-4c07-9a7d-c93cbab42743.png">
 
@@ -124,30 +126,38 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 
 **3.2 Sharing  Test output**
 
-* 3.2.1 `script log.txt ./assist.sh teardown`
+* 3.2.1 
+```
+script log.txt ./assist.sh teardown
+```
 
-<img width="591" alt="Screenshot 2022-05-09 at 11 52 46 PM" src="https://user-images.githubusercontent.com/102589729/167473648-ed15885a-ed7a-469c-88e0-c8fee370e180.png">
+<img width="584" alt="Screenshot 2022-05-10 at 12 57 22 PM" src="https://user-images.githubusercontent.com/102589729/167573108-2f8411a5-ca8e-4e35-948a-fd24858bfe56.png">
 
-* 3.2.2 `script log.txt ./assist.sh setup`
 
-<img width="591" alt="Screenshot 2022-05-09 at 11 51 32 PM" src="https://user-images.githubusercontent.com/102589729/167473905-698cb0b7-de52-4cff-a061-575e43cd1a67.png">
+* 3.2.2 
+```script log.txt ./assist.sh setup
+```
+<img width="584" alt="Screenshot 2022-05-10 at 1 10 27 PM" src="https://user-images.githubusercontent.com/102589729/167575501-9687f333-4e39-421d-bc40-1ee70a5b7462.png">
+
 
 * 3.2.3 `script log.txt ./assist.sh test `
-
-<img width="591" alt="Screenshot 2022-05-09 at 11 51 17 PM" src="https://user-images.githubusercontent.com/102589729/167474046-a96db6d4-1317-4ff1-bafa-e55d9f724a34.png">
+<img width="584" alt="Screenshot 2022-05-10 at 1 12 17 PM" src="https://user-images.githubusercontent.com/102589729/167576074-b779686c-4167-4421-b2fa-12e8f3fdf3c2.png">
 
 * 3.2.3 `script log.txt ./assist.sh pre-checks`
 
-<img width="591" alt="Screenshot 2022-05-09 at 11 51 02 PM" src="https://user-images.githubusercontent.com/102589729/167474150-3f4b73d7-6693-4d11-bac0-0806dbacf4e0.png">
+<img width="584" alt="Screenshot 2022-05-10 at 1 14 39 PM" src="https://user-images.githubusercontent.com/102589729/167576524-5d6015e0-67ac-4d46-80c2-b586c29f7f52.png">
+
 
 
 * 3.2.4 `script log.txt ./assist.sh speed-test`
 
-<img width="591" alt="Screenshot 2022-05-09 at 11 50 42 PM" src="https://user-images.githubusercontent.com/102589729/167474265-a5e72897-082a-45f5-b930-353686753df2.png">
+<img width="584" alt="Screenshot 2022-05-10 at 1 17 19 PM" src="https://user-images.githubusercontent.com/102589729/167576807-f518cb72-be13-415a-ab7b-f0d1ac67e656.png">
+
 
 * 3.2.4. ` script log.txt ./assist.sh check`
 
-<img width="591" alt="Screenshot 2022-05-09 at 11 53 11 PM" src="https://user-images.githubusercontent.com/102589729/167474442-e027c451-dbdd-41cf-b425-f8431eba509b.png">
+<img width="584" alt="Screenshot 2022-05-10 at 1 18 42 PM" src="https://user-images.githubusercontent.com/102589729/167576884-250c16d6-c2af-4c98-bdd6-42c9b6ed43ae.png">
+
 
 
 #  AWS - COST - HUB  Referring to  [AWS-COST-HUB README.md](https://github.com/rajasoun/aws-cost-hub/blob/main/README.md)
