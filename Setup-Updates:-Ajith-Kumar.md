@@ -92,7 +92,7 @@ In macOS Terminal Window, Run following commands for workspace setup
 
 * command 
 
-`./assist.sh setup
+`./assist.sh setup`
 
 
 <img width="591" alt="Screenshot 2022-05-09 at 11 00 48 PM" src="https://user-images.githubusercontent.com/102589729/167465051-fecdd213-6b4c-4348-8b0e-4a7fff7e3d27.png">
