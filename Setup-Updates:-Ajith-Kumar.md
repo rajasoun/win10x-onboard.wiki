@@ -144,7 +144,8 @@ output:
 
 command:
 
-```script log.txt ./assist.sh setup
+```
+script log.txt ./assist.sh setup
 ```
 
 output:
