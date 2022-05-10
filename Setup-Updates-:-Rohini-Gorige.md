@@ -14,17 +14,11 @@ Output:
 
 **Step: [1.2] HyperV is Enabled**
 
+Command Executed:
+
 ```
 systeminfo
 ```
-
-* If HyperV is Disable: 
-
-Output:
-
-<img width="577" alt="hyper v disable" src="https://user-images.githubusercontent.com/102786626/167389915-5613d485-f0ef-4c17-b098-d7edfcb45edb.PNG">
-
-* If HyperV is Enable:
 
 Output:
 
