@@ -158,13 +158,20 @@ Output:
 
 **Step: [2.5] Test Docker Setup**
 
+
 **Step: [2.5.1] Docker Test**
+
 
 1. Open Git Bash command prompt and output should contain Hello from Docker
 
 ```
 docker run --rm hello-world
 ```
+
+Output: 
+
+<img width="456" alt="dock1" src="https://user-images.githubusercontent.com/102786626/167545728-1f38b091-5f4a-45e4-b18c-f4b536f6812b.PNG">
+
 
 2. Bash Test: Check the Speed of the Internet using Bash Script
 
