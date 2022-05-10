@@ -40,7 +40,7 @@ In macOS Terminal Window, Run Prerequisites Checks for Docker Desktop Installati
 
 <img width="561" alt="Screenshot 2022-05-09 at 7 03 55 PM" src="https://user-images.githubusercontent.com/102589729/167422394-f3aa30ab-6316-4e2a-9e86-993c4af6d35b.png">
 
-** command ** 
+**command** 
 
 ```
 ./assist.sh speed-test
@@ -50,7 +50,7 @@ In macOS Terminal Window, Run Prerequisites Checks for Docker Desktop Installati
 
 <img width="561" alt="Screenshot 2022-05-09 at 7 04 31 PM" src="https://user-images.githubusercontent.com/102589729/167423685-d1f6f3bf-f5e4-4945-b6d0-a5fc1495e7a8.png">
 
-**Step 2.1 Docker Desktop for MAC ( with docker )** 
+**Step 1.2.2 Docker Desktop for MAC ( with docker )** 
 
 **Downloading Docker** 
 
@@ -65,14 +65,14 @@ In macOS Terminal Window, Run Prerequisites Checks for Docker Desktop Installati
 <img width="1297" alt="Screenshot 2022-05-09 at 8 37 38 PM" src="https://user-images.githubusercontent.com/102589729/167439944-094de445-ec00-4c07-9a7d-c93cbab42743.png">
 
 
-**Docker Decktop for MAC**
-In macOS Terminal Window, Run Prerequisites Checks for Docker Desktop Installation
+**command**
 
 ```
 ./assist.sh pre-checks
 ```
 
-<img width="609" alt="Screenshot 2022-05-09 at 8 43 52 PM" src="https://user-images.githubusercontent.com/102589729/167441556-722faf7f-0f99-4b39-a158-e07606d17797.png">
+<img width="584" alt="Screenshot 2022-05-10 at 12 30 17 PM" src="https://user-images.githubusercontent.com/102589729/167567871-5e978380-4e26-47dd-9d9c-9675ca010702.png">
+
 
 
 **SpeedTest via Docker**
@@ -81,83 +81,48 @@ In macOS Terminal Window, Run Prerequisites Checks for Docker Desktop Installati
 ./assist.sh speed-test
 ```
 
-<img width="609" alt="Screenshot 2022-05-09 at 8 49 15 PM" src="https://user-images.githubusercontent.com/102589729/167442226-26004ce3-0698-4e7b-b2cd-118f9f85aa4b.png">
+<img width="584" alt="Screenshot 2022-05-10 at 12 32 50 PM" src="https://user-images.githubusercontent.com/102589729/167568049-bd19f3d8-ab9c-48cc-9918-173158a63142.png">
 
-### 2. Setup
+**STEP 2. Setup**
 
-#### 2.1 Workspace & Applications
-In macOS Terminal Window, Run following commands for workspace setup
-
-
-
-
-#### 2.2 TEARDOWN 
+**2.1 TEARDOWN** 
 
 * command 
 
 `./assist.sh teardown`
 
 
-<img width="591" alt="Screenshot 2022-05-09 at 10 48 28 PM" src="https://user-images.githubusercontent.com/102589729/167463257-c2b53d7d-5274-410b-814b-1995bdba9d51.png">
+<img width="584" alt="Screenshot 2022-05-10 at 12 39 03 PM" src="https://user-images.githubusercontent.com/102589729/167569640-4c855053-8523-42d5-9009-e17fb31b18f9.png">
 
 
-#### SETUP 2.3
+
+**2.2 SETUP** 
 
 * command 
 
 `./assist.sh setup`
 
+<img width="584" alt="Screenshot 2022-05-10 at 12 44 30 PM" src="https://user-images.githubusercontent.com/102589729/167570939-5f3f5d70-ec2e-41b5-bcbd-a7b3d41b1d88.png">
 
-<img width="591" alt="Screenshot 2022-05-09 at 11 00 48 PM" src="https://user-images.githubusercontent.com/102589729/167465051-fecdd213-6b4c-4348-8b0e-4a7fff7e3d27.png">
-
-* command 
-
-`./assist.sh test` 
-
-<img width="591" alt="Screenshot 2022-05-09 at 11 03 46 PM" src="https://user-images.githubusercontent.com/102589729/167465510-12e20a4b-9828-4df3-aa89-3a939b8930db.png">
 
 * home brew path set command - **MANUAL STEPS**
 
-`echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/air-mac/.zprofile`
+```
+echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/air-mac/.zprofile
+eval "$(/opt/homebrew/bin/brew shellenv)"
+```
 
-`eval "$(/opt/homebrew/bin/brew shellenv)"`
-
-
-<img width="591" alt="Screenshot 2022-05-09 at 11 05 09 PM" src="https://user-images.githubusercontent.com/102589729/167466026-51391f5e-f731-4c8c-822a-181c8c6a41f3.png">
-
-
-* Again run  
-
-`./assist.sh test `
-
-<img width="591" alt="Screenshot 2022-05-09 at 11 08 45 PM" src="https://user-images.githubusercontent.com/102589729/167466215-08717eb1-7c3b-468c-89a3-ce480ffcd4d5.png">
+<img width="584" alt="Screenshot 2022-05-10 at 12 46 59 PM" src="https://user-images.githubusercontent.com/102589729/167571455-940a04c1-b23b-440d-8e05-9d106d11474e.png">
 
 
-* Installing wget  **manual steps**
-
-`brew install wget` 
-
-* Again run  **manual steps**
+**STEP 3 TEST**  
 
 `./assist.sh test `
 
-<img width="591" alt="Screenshot 2022-05-09 at 11 12 07 PM" src="https://user-images.githubusercontent.com/102589729/167468540-ed465c00-c074-4472-9bb1-6351034e9165.png">
+<img width="584" alt="Screenshot 2022-05-10 at 12 49 40 PM" src="https://user-images.githubusercontent.com/102589729/167571720-48203ad5-f7bc-4975-be69-ce7156c9c2c7.png">
 
 
-`./assist.sh setup `
-
-<img width="591" alt="Screenshot 2022-05-09 at 11 22 41 PM" src="https://user-images.githubusercontent.com/102589729/167468616-cbcde0b4-44f8-442a-929b-696b4e1b9d39.png">
-
-
-### 3 .TEST FINAL 
-
-* 3.1 End to end command 
-
-`./assist.sh test` 
-
-<img width="591" alt="Screenshot 2022-05-09 at 11 25 05 PM" src="https://user-images.githubusercontent.com/102589729/167468931-2fda78ff-54fa-4f40-b056-5229ff5b3b66.png">
-
-* 3.2 Sharing  Test output 
+**3.2 Sharing  Test output**
 
 * 3.2.1 `script log.txt ./assist.sh teardown`
 
