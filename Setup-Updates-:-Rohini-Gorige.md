@@ -28,6 +28,8 @@ Output:
 
 **Step: [2.1] Workspace & Applications**
 
+Command Executed:
+
 ```
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope currentuser
 ```
@@ -35,6 +37,9 @@ Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope currentuser
 Output:
 
 <img width="600" alt="workspace 1" src="https://user-images.githubusercontent.com/102786626/167391826-faaec586-2d48-42ec-bcff-dd8a76119ccd.PNG">
+
+
+Command Executed:
 
 ```
 iwr -useb https://raw.githubusercontent.com/rajasoun/win10x-onboard/main/e2e.ps1 | iex
@@ -44,6 +49,7 @@ Output:
 
 <img width="594" alt="123" src="https://user-images.githubusercontent.com/102786626/167414756-706c8840-a769-4151-b50a-6ad3a1ea1d1b.PNG">
 
+Command Executed:
 
 ```
 cd ~\workspace
