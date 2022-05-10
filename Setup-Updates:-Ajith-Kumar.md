@@ -1,4 +1,10 @@
 ## Referring To [MAC-ONBOARD](https://github.com/rajasoun/mac-onboard)
+
+## Prerequisites Checks 
+
+**Step: [1.1] Windows Version**
+
+Command Executed: 
 ### 1. Prerequisites Checks(without Downloading the Docker Desktop)
 #### 1.1. Docker Decktop for MAC
 In macOS Terminal Window, Run Prerequisites Checks for Docker Desktop Installation
