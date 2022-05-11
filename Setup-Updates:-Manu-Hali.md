@@ -167,3 +167,54 @@ output:
 ![image](https://user-images.githubusercontent.com/94919578/167834736-393dc8ce-46ca-4b1c-9a0a-f499a4fa9ab5.png)
 
 
+##  3. Test
+
+**Step: [3.1]  TDD Scripts**
+
+Command Executed:
+
+```
+Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
+```
+
+Output:
+
+
+![image](https://user-images.githubusercontent.com/94919578/167851283-b4bd0659-cde7-4721-91c7-0c4c3696189c.png)
+
+
+Command Executed:
+
+```
+Invoke-Pester src\lib\Apps.Installer.Tests.ps1 -Output Detailed
+```
+
+Output:
+
+![image](https://user-images.githubusercontent.com/94919578/167852218-f3b16fa5-03fe-4743-8970-c22cd0855b29.png)
+
+
+
+Command Executed:
+
+```
+Invoke-Pester src\lib\HyperV.Tests.ps1 -Output Detailed
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/94919578/167851815-3c8110a6-a744-4dfb-b093-53a1ae1f7eb3.png)
+
+
+Command Executed:
+
+```
+Invoke-Pester src\lib\Wsl.Tests.ps1 -Output Detailed
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/94919578/167852010-fd7a385b-6c6f-4f81-aad0-35d0062b9634.png)
+
+
+
