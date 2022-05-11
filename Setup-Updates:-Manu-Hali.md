@@ -98,3 +98,17 @@ Output: Defect
 
 
 
+**Step: [2.2] Hyper-V**
+
+command Executed:
+
+```
+Start-Process powershell -Verb runas
+cd win10x-onboard
+git pull --rebase
+.\e2e.ps1 -type hyperv
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/94919578/167805876-427bd6e4-7585-4558-9d94-5c08af96e5ae.png)
