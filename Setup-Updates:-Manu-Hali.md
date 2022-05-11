@@ -130,3 +130,40 @@ output:
 Output After Restart:
 
 ![image](https://user-images.githubusercontent.com/94919578/167811109-cf1b8a65-0d72-4e3a-b151-f34c81724f9b.png)
+
+
+**Step: [2.4]  Install Docker Desktop For Windows**
+
+ Installed  Docker Desktop
+
+![image](https://user-images.githubusercontent.com/94919578/167824789-5e1cadcc-7d56-4d1d-8673-5008a70333f8.png)
+
+
+**Step: [2.5]  Test Docker Setup**
+
+command Executed:
+
+```
+docker run --rm hello-world
+```
+
+output:
+
+
+
+![image](https://user-images.githubusercontent.com/94919578/167834042-f4380332-15e6-490d-a9d4-909a8223e027.png)
+
+
+
+command Executed:
+
+```
+MSYS_NO_PATHCONV=1  docker run --rm rajasoun/speedtest:0.1.0 "/go/bin/speedtest-go"
+```
+
+output:
+
+
+![image](https://user-images.githubusercontent.com/94919578/167834736-393dc8ce-46ca-4b1c-9a0a-f499a4fa9ab5.png)
+
+
