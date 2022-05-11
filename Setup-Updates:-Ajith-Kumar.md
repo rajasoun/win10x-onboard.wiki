@@ -4,6 +4,8 @@
 
 **STEP: [1.1] Workspace**
 
+command:
+
 ```
 mkdir workspace
 cd workspace
@@ -50,7 +52,7 @@ output:
 
 <img width="1297" alt="Screenshot 2022-05-09 at 8 14 07 PM" src="https://user-images.githubusercontent.com/102589729/167435346-739e4591-1803-4f3e-9baf-032f36a19e52.png">
 
-**Changing the buildit == false**
+**Changing the buildkit == false**
 
 output:
 
@@ -83,7 +85,9 @@ output:
 
 command:
 
-`./assist.sh teardown`
+```
+./assist.sh teardown
+```
 
 output:
 
@@ -116,7 +120,7 @@ output:
 <img width="584" alt="Screenshot 2022-05-10 at 12 46 59 PM" src="https://user-images.githubusercontent.com/102589729/167571455-940a04c1-b23b-440d-8e05-9d106d11474e.png">
 
 
-**STEP [3] TEST**  
+**STEP: [3] TEST**  
 
 command:
 
@@ -129,7 +133,7 @@ output:
 <img width="584" alt="Screenshot 2022-05-10 at 12 49 40 PM" src="https://user-images.githubusercontent.com/102589729/167571720-48203ad5-f7bc-4975-be69-ce7156c9c2c7.png">
 
 
-**STEP [3.2] Sharing  Test output**
+**STEP: [3.2] Sharing  Test output**
 
 command:
 
