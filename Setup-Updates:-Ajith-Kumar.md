@@ -35,8 +35,7 @@ cd workspace
 
 Output:
 
-<img width="591" alt="Screenshot 2022-05-09 at 9 18 29 PM" src="https://user-images.githubusercontent.com/102589729/167451793-1f99ed88-2ae9-48ac-a126-94685797e46e.png">
-
+<img width="584" alt="Screenshot 2022-05-11 at 1 24 08 PM" src="https://user-images.githubusercontent.com/102589729/167798054-403440dc-ca37-4704-be9c-a57f703b5067.png">
 
 **Step: [1.2] Docker Desktop for MAC** 
 
