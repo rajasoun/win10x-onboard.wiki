@@ -123,7 +123,10 @@ Start-Process powershell -Verb runas
 .\e2e.ps1 -type wsl
 ```
 
-output:
+output: 
 
 ![image](https://user-images.githubusercontent.com/94919578/167807989-a91eb001-73d3-4459-a18e-632500cbe9be.png)
 
+Output After Restart:
+
+![image](https://user-images.githubusercontent.com/94919578/167811109-cf1b8a65-0d72-4e3a-b151-f34c81724f9b.png)
