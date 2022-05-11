@@ -193,69 +193,6 @@ output:
 <img width="584" alt="Screenshot 2022-05-10 at 1 18 42 PM" src="https://user-images.githubusercontent.com/102589729/167576884-250c16d6-c2af-4c98-bdd6-42c9b6ed43ae.png">
 
 
-------------------------------------------------------------------------------------------------------------------------------------------
-
-
-#  AWS - COST - HUB  Referring to  [AWS-COST-HUB README.md](https://github.com/rajasoun/aws-cost-hub/blob/main/README.md)
-
-### 1. Pre-Requisites
-
-` wget -O- -q https://raw.githubusercontent.com/rajasoun/aws-toolz/main/all-in-one/speed.sh | bash`
-
-
-
-<img width="591" alt="Screenshot 2022-05-10 at 12 17 37 AM" src="https://user-images.githubusercontent.com/102589729/167477033-4225753e-2cea-4271-9be1-7834f8f22615.png">
-
-
-### 2. DEVELOPNMENT SETUP  
-
-* Open Terminal .
-* Clone Repo 
-
- ``` git clone https://github.com/rajasoun/aws-cost-hub
- cd aws-cost-hub
- code .
-```
-
-<img width="591" alt="Screenshot 2022-05-10 at 12 27 18 AM" src="https://user-images.githubusercontent.com/102589729/167479122-3a4bb53b-7ee7-410e-9e7d-3eb4617e845a.png">
-
-<img width="578" alt="Screenshot 2022-05-10 at 12 30 09 AM" src="https://user-images.githubusercontent.com/102589729/167479138-cc77b09e-64e7-43aa-8ef3-ca6eb066bf71.png">
-
-
-* Command run `/workspaces/tests/system/e2e_tests.sh` in the VSCODE terminal .
-
-<img width="868" alt="Screenshot 2022-05-10 at 12 44 05 AM" src="https://user-images.githubusercontent.com/102589729/167481403-33048561-6715-4b7c-bafe-f6e682cfaffe.png">
-
-* command run ` ci-cd config-prerequisite  ` In vs code terminal
-
- 
-<img width="584" alt="Screenshot 2022-05-10 at 12 46 40 AM" src="https://user-images.githubusercontent.com/102589729/167481779-29b5825b-e15b-47d5-bd94-c4ca0f20fe84.png">
-
-### 3 Configure gpg, pass and aws-vault
-
-* 3.1 command Run ` generate_gpg_keys` 
-
-<img width="584" alt="Screenshot 2022-05-10 at 12 54 18 AM" src="https://user-images.githubusercontent.com/102589729/167483549-cba41092-1de5-4710-9f3e-464f13de24ad.png">
-
-* 3.2  command run  
-
- ```
-$ gpg2 --list-keys
-$ init_pass_store
-
-```
-
-<img width="584" alt="Screenshot 2022-05-10 at 12 55 04 AM" src="https://user-images.githubusercontent.com/102589729/167483728-f57f5ffa-570e-40cb-86b2-7cb21b1fa4f3.png">
-
-
-* 3.3 Configure aws-vault through wrapper  command run - `$ aws-env`
-
-<img width="584" alt="Screenshot 2022-05-10 at 1 09 47 AM" src="https://user-images.githubusercontent.com/102589729/167485261-18cb6e06-295f-4aa2-9737-8a3526019a91.png">
-
-
-
-
-
 
 
 
