@@ -217,4 +217,49 @@ output:
 ![image](https://user-images.githubusercontent.com/94919578/167852010-fd7a385b-6c6f-4f81-aad0-35d0062b9634.png)
 
 
+**Step: [3.2]  ATDD Scripts**
+
+Command Executed:
+
+```
+Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/94919578/167857445-0841f175-5e1d-4b03-823d-dc26c1660602.png)
+
+
+Command Executed:
+
+```
+Invoke-Pester e2e.Tests.ps1 -Tag "apps"   -Output Detailed
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/94919578/167857590-8753e07b-857c-494e-8a38-ea434cd7a3b8.png)
+
+
+Command Executed:
+
+```
+Invoke-Pester e2e.Tests.ps1 -Tag "hyperv" -Output Detailed
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/94919578/167858181-5222491d-647d-4ed0-801e-526be6518113.png)
+
+
+Command Executed:
+
+```
+Invoke-Pester e2e.Tests.ps1 -Tag "wsl2"   -Output Detailed
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/94919578/167858371-1fcb8476-f1fa-4227-88e7-4d929c68d71e.png)
+
 
