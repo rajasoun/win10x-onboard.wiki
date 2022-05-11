@@ -112,3 +112,17 @@ git pull --rebase
 output:
 
 ![image](https://user-images.githubusercontent.com/94919578/167805876-427bd6e4-7585-4558-9d94-5c08af96e5ae.png)
+
+
+**Step: [2.3]  WSL2 & Kernel Update**
+
+command Executed:
+
+```
+Start-Process powershell -Verb runas
+.\e2e.ps1 -type wsl
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/94919578/167807300-5617f663-ef2d-4b7a-aeff-870f1c06e2df.png)
