@@ -37,7 +37,7 @@ output:
 
 **Step: [2.1] Workspace & Applications**
 
-command Executed:
+commands Executed:
 
 
 ```
@@ -52,6 +52,49 @@ output:
 
 
 ![image](https://user-images.githubusercontent.com/94919578/167784281-a1a6897d-45df-438d-9511-0f30b2b0baa9.png)
+
+
+
+command Executed:
+
+```
+Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
+```
+
+Output:
+
+![image](https://user-images.githubusercontent.com/94919578/167791161-d3a44ae1-cf0c-48bf-90d3-1e0f7e4ee614.png)
+
+
+command Executed:
+
+```
+Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
+```
+
+output: 
+
+screenshot 1 of 2
+
+![image](https://user-images.githubusercontent.com/94919578/167794992-d33e7fe3-c457-496f-835c-472bc758e132.png)
+
+
+
+screenshot 2 of 2
+
+![image](https://user-images.githubusercontent.com/94919578/167795202-cf374447-90f7-4a9c-bf38-8507f02b626c.png)
+
+
+command Executed:
+
+```
+Invoke-Pester src\lib\Apps.Installer.Tests.ps1 -Output Detailed
+```
+
+
+Output: Defect
+
+![image](https://user-images.githubusercontent.com/94919578/167803282-aade13b4-b4ff-468c-8f03-50bd878453b2.png)
 
 
 
