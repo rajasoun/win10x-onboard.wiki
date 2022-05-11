@@ -141,43 +141,43 @@ output:
 
 <img width="584" alt="Screenshot 2022-05-10 at 1 10 27 PM" src="https://user-images.githubusercontent.com/102589729/167575501-9687f333-4e39-421d-bc40-1ee70a5b7462.png">
 
-command: 
+Command Executed: 
 
 ```
 script log.txt ./assist.sh test
 ```
 
-output:
+Output:
 
 <img width="584" alt="Screenshot 2022-05-10 at 1 12 17 PM" src="https://user-images.githubusercontent.com/102589729/167576074-b779686c-4167-4421-b2fa-12e8f3fdf3c2.png">
 
-command:
+Command Executed:
 
 ```
 script log.txt ./assist.sh pre-checks
 ```
 
-output:
+Output:
 
 <img width="584" alt="Screenshot 2022-05-10 at 1 14 39 PM" src="https://user-images.githubusercontent.com/102589729/167576524-5d6015e0-67ac-4d46-80c2-b586c29f7f52.png">
 
-command:
+Command Executed:
 
 ```
 script log.txt ./assist.sh speed-test
 ```
 
-output: 
+Output: 
 
 <img width="584" alt="Screenshot 2022-05-10 at 1 17 19 PM" src="https://user-images.githubusercontent.com/102589729/167576807-f518cb72-be13-415a-ab7b-f0d1ac67e656.png">
 
-command:
+Command Executed:
 
 ``` 
 script log.txt ./assist.sh check
 ```
 
-output:
+Output:
 
 <img width="584" alt="Screenshot 2022-05-10 at 1 18 42 PM" src="https://user-images.githubusercontent.com/102589729/167576884-250c16d6-c2af-4c98-bdd6-42c9b6ed43ae.png">
 
