@@ -79,9 +79,9 @@ output:
 
 <img width="584" alt="Screenshot 2022-05-10 at 12 32 50 PM" src="https://user-images.githubusercontent.com/102589729/167568049-bd19f3d8-ab9c-48cc-9918-173158a63142.png">
 
-**STEP [2] Setup**
+**STEP: [2] Setup**
 
-**STEP [2.1] TEARDOWN** 
+**STEP: [2.1] TEARDOWN** 
 
 command:
 
@@ -93,7 +93,7 @@ output:
 
 <img width="584" alt="Screenshot 2022-05-10 at 12 39 03 PM" src="https://user-images.githubusercontent.com/102589729/167569640-4c855053-8523-42d5-9009-e17fb31b18f9.png">
 
-**STEP [2.2] SETUP** 
+**STEP: [2.2] SETUP** 
 
 command:
 
