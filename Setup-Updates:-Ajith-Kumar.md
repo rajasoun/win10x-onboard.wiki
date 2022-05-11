@@ -13,7 +13,8 @@ cd workspace
 
 Output:
 
-<img width="586" alt="Screenshot 2022-05-09 at 8 55 14 PM" src="https://user-images.githubusercontent.com/102589729/167443474-358f4092-e2a9-4b4d-876b-08393d7adcb8.png">
+<img width="584" alt="Screenshot 2022-05-11 at 11 53 15 AM" src="https://user-images.githubusercontent.com/102589729/167796949-b93b03b4-2468-428c-8d4a-8e7ba51d91f5.png">
+
 
 Command Executed:
 
@@ -137,7 +138,7 @@ Command Executed:
 script log.txt ./assist.sh setup
 ```
 
-output:
+Output:
 
 <img width="584" alt="Screenshot 2022-05-10 at 1 10 27 PM" src="https://user-images.githubusercontent.com/102589729/167575501-9687f333-4e39-421d-bc40-1ee70a5b7462.png">
 
