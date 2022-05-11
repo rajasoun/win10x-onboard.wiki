@@ -106,20 +106,6 @@ output:
 <img width="584" alt="Screenshot 2022-05-10 at 12 44 30 PM" src="https://user-images.githubusercontent.com/102589729/167570939-5f3f5d70-ec2e-41b5-bcbd-a7b3d41b1d88.png">
 
 
-**home brew path set command - **MANUAL STEPS****
-
-command:
-
-```
-echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/air-mac/.zprofile
-eval "$(/opt/homebrew/bin/brew shellenv)"
-```
-
-output:
-
-<img width="584" alt="Screenshot 2022-05-10 at 12 46 59 PM" src="https://user-images.githubusercontent.com/102589729/167571455-940a04c1-b23b-440d-8e05-9d106d11474e.png">
-
-
 **STEP: [3] TEST**  
 
 command:
