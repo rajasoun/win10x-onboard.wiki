@@ -4,7 +4,7 @@
 
 **STEP: [1.1] Workspace**
 
-command:
+Command Executed:
 
 ```
 mkdir workspace
@@ -15,7 +15,7 @@ Output:
 
 <img width="586" alt="Screenshot 2022-05-09 at 8 55 14 PM" src="https://user-images.githubusercontent.com/102589729/167443474-358f4092-e2a9-4b4d-876b-08393d7adcb8.png">
 
-command:
+Command Executed:
 
 ```
 git clone https://github.com/rajasoun/mac-onboard
@@ -26,14 +26,14 @@ ASKING TO INSTALL GIT:
 
 <img width="591" alt="Screenshot 2022-05-09 at 9 03 59 PM" src="https://user-images.githubusercontent.com/102589729/167445192-8b7bc009-12c2-48ea-8a37-043dbee6313e.png">
 
-Command:  
+Command Executed:  
 
 ```
 git clone https://github.com/rajasoun/mac-onboard
 cd workspace
 ```
 
-output:
+Output:
 
 <img width="591" alt="Screenshot 2022-05-09 at 9 18 29 PM" src="https://user-images.githubusercontent.com/102589729/167451793-1f99ed88-2ae9-48ac-a126-94685797e46e.png">
 
@@ -42,40 +42,40 @@ output:
 
 **Downloading Docker** 
 
-output:
+Output:
 
 <img width="561" alt="Screenshot 2022-05-09 at 7 19 18 PM" src="https://user-images.githubusercontent.com/102589729/167424736-0ff262f1-ffa3-447f-a754-b216df20bbef.png">
 
 **Downloaded Docker**
 
-output:
+Output:
 
 <img width="1297" alt="Screenshot 2022-05-09 at 8 14 07 PM" src="https://user-images.githubusercontent.com/102589729/167435346-739e4591-1803-4f3e-9baf-032f36a19e52.png">
 
 **Changing the buildkit == false**
 
-output:
+Output:
 
 <img width="1297" alt="Screenshot 2022-05-09 at 8 37 38 PM" src="https://user-images.githubusercontent.com/102589729/167439944-094de445-ec00-4c07-9a7d-c93cbab42743.png">
 
-command:
+Command Executed:
 
 ```
 ./assist.sh pre-checks
 ```
-output:
+Output:
 
 <img width="584" alt="Screenshot 2022-05-10 at 12 30 17 PM" src="https://user-images.githubusercontent.com/102589729/167567871-5e978380-4e26-47dd-9d9c-9675ca010702.png">
 
 **STEP: [1.3] SpeedTest via Docker**
 
-command:
+Command Executed:
 
 ```
 ./assist.sh speed-test
 ```
 
-output:
+Output:
 
 <img width="584" alt="Screenshot 2022-05-10 at 12 32 50 PM" src="https://user-images.githubusercontent.com/102589729/167568049-bd19f3d8-ab9c-48cc-9918-173158a63142.png">
 
@@ -83,55 +83,55 @@ output:
 
 **STEP: [2.1] TEARDOWN** 
 
-command:
+Command Executed:
 
 ```
 ./assist.sh teardown
 ```
 
-output:
+Output:
 
 <img width="584" alt="Screenshot 2022-05-10 at 12 39 03 PM" src="https://user-images.githubusercontent.com/102589729/167569640-4c855053-8523-42d5-9009-e17fb31b18f9.png">
 
 **STEP: [2.2] SETUP** 
 
-command:
+Command Executed:
 
 ```
 ./assist.sh setup
 ```
 
-output:
+Output:
 
 <img width="584" alt="Screenshot 2022-05-10 at 12 44 30 PM" src="https://user-images.githubusercontent.com/102589729/167570939-5f3f5d70-ec2e-41b5-bcbd-a7b3d41b1d88.png">
 
 
 **STEP: [3] TEST**  
 
-command:
+Command Executed:
 
 ```
 ./assist.sh test
 ```
 
-output:
+Output:
 
 <img width="584" alt="Screenshot 2022-05-10 at 12 49 40 PM" src="https://user-images.githubusercontent.com/102589729/167571720-48203ad5-f7bc-4975-be69-ce7156c9c2c7.png">
 
 
 **STEP: [3.2] Sharing  Test output**
 
-command:
+Command Executed:
 
 ```
 script log.txt ./assist.sh teardown
 ```
 
-output:
+Output:
 
 <img width="584" alt="Screenshot 2022-05-10 at 12 57 22 PM" src="https://user-images.githubusercontent.com/102589729/167573108-2f8411a5-ca8e-4e35-948a-fd24858bfe56.png">
 
-command:
+Command Executed:
 
 ```
 script log.txt ./assist.sh setup
