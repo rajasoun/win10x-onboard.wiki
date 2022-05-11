@@ -2,7 +2,7 @@
 
 ## Prerequisites Checks 
 
-**STEP [1.1] Workspace**
+**STEP: [1.1] Workspace**
 
 ```
 mkdir workspace
@@ -24,8 +24,7 @@ ASKING TO INSTALL GIT:
 
 <img width="591" alt="Screenshot 2022-05-09 at 9 03 59 PM" src="https://user-images.githubusercontent.com/102589729/167445192-8b7bc009-12c2-48ea-8a37-043dbee6313e.png">
 
-
-* Command run  
+Command:  
 
 ```
 git clone https://github.com/rajasoun/mac-onboard
@@ -37,7 +36,7 @@ output:
 <img width="591" alt="Screenshot 2022-05-09 at 9 18 29 PM" src="https://user-images.githubusercontent.com/102589729/167451793-1f99ed88-2ae9-48ac-a126-94685797e46e.png">
 
 
-**Step [1.2] Docker Desktop for MAC** 
+**Step: [1.2] Docker Desktop for MAC** 
 
 **Downloading Docker** 
 
@@ -66,7 +65,7 @@ output:
 
 <img width="584" alt="Screenshot 2022-05-10 at 12 30 17 PM" src="https://user-images.githubusercontent.com/102589729/167567871-5e978380-4e26-47dd-9d9c-9675ca010702.png">
 
-**STEP [1.3] SpeedTest via Docker**
+**STEP: [1.3] SpeedTest via Docker**
 
 command:
 
