@@ -13,8 +13,7 @@ cd workspace
 
 Output:
 
-<img width="584" alt="Screenshot 2022-05-11 at 11 53 15 AM" src="https://user-images.githubusercontent.com/102589729/167796949-b93b03b4-2468-428c-8d4a-8e7ba51d91f5.png">
-
+<img width="584" alt="Screenshot 2022-05-11 at 1 22 34 PM" src="https://user-images.githubusercontent.com/102589729/167797727-e2b40c21-1be7-431c-afcf-6992ddbebdf0.png">
 
 Command Executed:
 
