@@ -141,6 +141,8 @@ Output After Restart:
 
 **Step: [2.5]  Test Docker Setup**
 
+**Step: [2.5.1]**
+
 command Executed:
 
 ```
@@ -154,6 +156,7 @@ output:
 ![image](https://user-images.githubusercontent.com/94919578/167834042-f4380332-15e6-490d-a9d4-909a8223e027.png)
 
 
+**Step: [2.5.2]**
 
 command Executed:
 
