@@ -7,7 +7,7 @@ Reference: [README](https://github.com/rajasoun/win10x-onboard/blob/main/README.
 **Step: [1.1] Windows Version**
 
 Command
----
+-------
 
 ```
 Get-ComputerInfo | select WindowsProductName, WindowsVersion
