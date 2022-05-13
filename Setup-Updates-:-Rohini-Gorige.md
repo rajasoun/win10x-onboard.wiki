@@ -258,11 +258,15 @@ Output:
 
 **Review Comments**
 
-1. Step Numbers are missing
+1. Step Numbers are missing. It should contain all
+1.1, 1.2, 2.1, 2.2,2.3, 2.4, 2.5, 3.1, 3.2 
+
 1. Run `git pull --rebase``. Re Execute Steps 
 ```
-Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed] . Powershell version check should pass.
+Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed] . 
 ```
+Powershell version check should pass.
+
 1. Execute steps Step: [3.1] ATDD Scripts with elevated privileges 
 
 ```
