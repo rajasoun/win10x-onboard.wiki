@@ -115,3 +115,32 @@ MSYS_NO_PATHCONV=1  docker run --rm rajasoun/speedtest:0.1.0 "/go/bin/speedtest-
 ```
 
 Output:
+
+## 3. Test 
+
+**Step: [3.1] TDD Scripts**
+
+Command Executed: 
+
+```
+Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
+Invoke-Pester src\lib\Apps.Installer.Tests.ps1 -Output Detailed
+Invoke-Pester src\lib\HyperV.Tests.ps1 -Output Detailed
+Invoke-Pester src\lib\Wsl.Tests.ps1 -Output Detailed
+```
+
+Output:
+
+
+**Step: [3.2] ATDD Scripts**
+
+Command Executed: 
+
+```
+Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
+Invoke-Pester e2e.Tests.ps1 -Tag "apps"   -Output Detailed
+Invoke-Pester e2e.Tests.ps1 -Tag "hyperv" -Output Detailed
+Invoke-Pester e2e.Tests.ps1 -Tag "wsl2"   -Output Detailed
+```
+
+Output:
