@@ -118,14 +118,48 @@ Output:
 
 ## 3. Test 
 
-**Step: [3.1] TDD Scripts**
+### 3.1 TDD Scripts 
+
+**Step: [3.1.1] Workspace Tests**
 
 Command Executed: 
 
 ```
 Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
+```
+
+Output:
+
+
+**Step: [3.1.2] Application Tests**
+
+Command Executed: 
+
+```
 Invoke-Pester src\lib\Apps.Installer.Tests.ps1 -Output Detailed
+```
+
+Output:
+
+
+**Step: [3.1.3] HyperV Tests**
+
+Command Executed: 
+
+```
+
 Invoke-Pester src\lib\HyperV.Tests.ps1 -Output Detailed
+```
+
+Output:
+
+
+**Step: [3.1.4] WSL2 Tests**
+
+Command Executed: 
+
+```
+
 Invoke-Pester src\lib\Wsl.Tests.ps1 -Output Detailed
 ```
 
