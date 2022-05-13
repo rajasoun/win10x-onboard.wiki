@@ -48,7 +48,7 @@ Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
 Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
 ```
 
-Output:
+<u>Output</u>
 
 **Step: [2.1.3] Applications Setup**
 
@@ -58,7 +58,7 @@ Output:
 Invoke-Pester src\lib\Apps.Installer.Tests.ps1 -Output Detailed
 ```
 
-Output:
+<u>Output</u>
 
 ### 2.2 HyperV
 
@@ -72,7 +72,7 @@ git pull --rebase
 .\e2e.ps1 -type hyperv
 ```
 
-Output:
+<u>Output</u>
 
 ### 2.3 WSL2 & Kernel Update
 
@@ -86,7 +86,7 @@ Start-Process powershell -Verb runas
 .\e2e.ps1 -type wsl
 ```
 
-Output:
+<u>Output</u>
 
 
 ### 2.5  Test Docker Setup
@@ -99,7 +99,7 @@ Output:
 docker run --rm hello-world
 ```
 
-Output:
+<u>Output</u>
 
 **Step: [2.5.2] Docker speed-test**
 
@@ -109,7 +109,7 @@ Output:
 MSYS_NO_PATHCONV=1  docker run --rm rajasoun/speedtest:0.1.0 "/go/bin/speedtest-go"
 ```
 
-Output:
+<u>Output</u>
 
 ## 3. Test 
 
@@ -123,7 +123,7 @@ Output:
 Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
 ```
 
-Output:
+<u>Output</u>
 
 
 **Step: [3.1.2] Application Tests**
@@ -134,7 +134,7 @@ Output:
 Invoke-Pester src\lib\Apps.Installer.Tests.ps1 -Output Detailed
 ```
 
-Output:
+<u>Output</u>
 
 
 **Step: [3.1.3] HyperV Tests**
@@ -146,7 +146,7 @@ Output:
 Invoke-Pester src\lib\HyperV.Tests.ps1 -Output Detailed
 ```
 
-Output:
+<u>Output</u>
 
 
 **Step: [3.1.4] WSL2 Tests**
@@ -158,7 +158,7 @@ Output:
 Invoke-Pester src\lib\Wsl.Tests.ps1 -Output Detailed
 ```
 
-Output:
+<u>Output</u>
 
 
 ### 3.2 ATDD Scripts 
@@ -171,7 +171,7 @@ Output:
 Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
 ```
 
-Output:
+<u>Output</u>
 
 **Step: [3.2.2] Application Tests**
 
@@ -181,7 +181,7 @@ Output:
 Invoke-Pester e2e.Tests.ps1 -Tag "apps"   -Output Detailed
 ```
 
-Output:
+<u>Output</u>
 
 **Step: [3.2.3] HyperV Tests**
 
@@ -191,7 +191,7 @@ Output:
 Invoke-Pester e2e.Tests.ps1 -Tag "hyperv" -Output Detailed
 ```
 
-Output:
+<u>Output</u>
 
 **Step: [3.2.3] WSL2 Tests**
 
@@ -201,4 +201,4 @@ Output:
 Invoke-Pester e2e.Tests.ps1 -Tag "wsl2"   -Output Detailed
 ```
 
-Output:
+<u>Output</u>
