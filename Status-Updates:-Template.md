@@ -6,14 +6,11 @@ Reference: [README](https://github.com/rajasoun/win10x-onboard/blob/main/README.
 
 **Step: [1.1] Windows Version**
 
-<u>Command:</u>
-
-
+<u>Command</u>
 ```
 Get-ComputerInfo | select WindowsProductName, WindowsVersion
 ```
-
-Output:
+<u>Output</u>
 
 
 **Step: [1.2] HyperV is Enabled**
