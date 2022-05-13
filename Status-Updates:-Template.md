@@ -15,13 +15,11 @@ Get-ComputerInfo | select WindowsProductName, WindowsVersion
 
 **Step: [1.2] HyperV is Enabled**
 
-Command Executed: 
-
+<u>Command</u>
 ```
 systeminfo
 ```
-
-Output:
+<u>Output</u>
 
 
 ## 2. Setup
@@ -30,8 +28,7 @@ Output:
 
 **Step: [2.1.1] Workspace**
 
-Command Executed: 
-
+<u>Command</u>
 ```
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope currentuser
 iwr -useb https://raw.githubusercontent.com/rajasoun/win10x-onboard/main/e2e.ps1 | iex
@@ -41,11 +38,11 @@ cd win10x-onboard
 Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
 ```
 
-Output:
+<u>Output</u>
 
 **Step: [2.1.2] Prerequisite Checks**
 
-Command Executed: 
+<u>Command</u>
 
 ```
 Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
@@ -55,7 +52,7 @@ Output:
 
 **Step: [2.1.3] Applications Setup**
 
-Command Executed: 
+<u>Command</u>
 
 ```
 Invoke-Pester src\lib\Apps.Installer.Tests.ps1 -Output Detailed
@@ -67,7 +64,7 @@ Output:
 
 **Step: [2.2.1] Enable HyperV**
 
-Command Executed: 
+<u>Command</u> 
 
 ```
 Start-Process powershell -Verb runas
@@ -81,7 +78,7 @@ Output:
 
 **Step: [2.3] WSL2 & Kernel Update**
 
-Command Executed: 
+<u>Command</u>
 
 ```
 Start-Process powershell -Verb runas
@@ -96,7 +93,7 @@ Output:
 
 **Step: [2.5.1] Docker hello-world**
 
-Command Executed: 
+<u>Command</u>
 
 ```
 docker run --rm hello-world
@@ -106,7 +103,7 @@ Output:
 
 **Step: [2.5.2] Docker speed-test**
 
-Command Executed: 
+<u>Command</u>
 
 ```
 MSYS_NO_PATHCONV=1  docker run --rm rajasoun/speedtest:0.1.0 "/go/bin/speedtest-go"
@@ -120,7 +117,7 @@ Output:
 
 **Step: [3.1.1] Workspace Tests**
 
-Command Executed: 
+<u>Command</u>
 
 ```
 Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
@@ -131,7 +128,7 @@ Output:
 
 **Step: [3.1.2] Application Tests**
 
-Command Executed: 
+<u>Command</u>
 
 ```
 Invoke-Pester src\lib\Apps.Installer.Tests.ps1 -Output Detailed
@@ -142,7 +139,7 @@ Output:
 
 **Step: [3.1.3] HyperV Tests**
 
-Command Executed: 
+<u>Command</u>
 
 ```
 
@@ -154,7 +151,7 @@ Output:
 
 **Step: [3.1.4] WSL2 Tests**
 
-Command Executed: 
+<u>Command</u>
 
 ```
 
@@ -168,7 +165,7 @@ Output:
 
 **Step: [3.2.1] Prerequisite Tests**
 
-Command Executed: 
+<u>Command</u>
 
 ```
 Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
@@ -178,7 +175,7 @@ Output:
 
 **Step: [3.2.2] Application Tests**
 
-Command Executed: 
+<u>Command</u> 
 
 ```
 Invoke-Pester e2e.Tests.ps1 -Tag "apps"   -Output Detailed
@@ -188,7 +185,7 @@ Output:
 
 **Step: [3.2.3] HyperV Tests**
 
-Command Executed: 
+<u>Command</u>
 
 ```
 Invoke-Pester e2e.Tests.ps1 -Tag "hyperv" -Output Detailed
@@ -198,7 +195,7 @@ Output:
 
 **Step: [3.2.3] WSL2 Tests**
 
-Command Executed: 
+<u>Command</u> 
 
 ```
 Invoke-Pester e2e.Tests.ps1 -Tag "wsl2"   -Output Detailed
