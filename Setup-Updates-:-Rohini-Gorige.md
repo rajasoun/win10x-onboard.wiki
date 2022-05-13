@@ -254,18 +254,21 @@ Output:
 <img width="548" alt="attd4" src="https://user-images.githubusercontent.com/102786626/167428573-03d38a7d-9095-4bfa-ab5c-4bc0879b7dbb.PNG">
 
 
-<p>
+
+
 **Review Comments**
 
-1. Run `git pull --rebase``. Re Execute Steps - [] . Powershell version check should pass.
-2. Execute steps Step: [3.1] ATDD Scripts with elevated privileges 
+1. Step Numbers are missing
+1. Run `git pull --rebase``. Re Execute Steps 
+```
+Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed] . Powershell version check should pass.
+```
+1. Execute steps Step: [3.1] ATDD Scripts with elevated privileges 
 
 ```
 Start-Process PowerShell -Verb runas
 Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
 ```
-
-</p>
 
 > FYI: Output should not contain any RED
 
