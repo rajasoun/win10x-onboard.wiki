@@ -166,14 +166,43 @@ Invoke-Pester src\lib\Wsl.Tests.ps1 -Output Detailed
 Output:
 
 
-**Step: [3.2] ATDD Scripts**
+### 3.2 ATDD Scripts 
+
+**Step: [3.2.1] Prerequisite Tests**
 
 Command Executed: 
 
 ```
 Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
+```
+
+Output:
+
+**Step: [3.2.2] Application Tests**
+
+Command Executed: 
+
+```
 Invoke-Pester e2e.Tests.ps1 -Tag "apps"   -Output Detailed
+```
+
+Output:
+
+**Step: [3.2.3] HyperV Tests**
+
+Command Executed: 
+
+```
 Invoke-Pester e2e.Tests.ps1 -Tag "hyperv" -Output Detailed
+```
+
+Output:
+
+**Step: [3.2.3] WSL2 Tests**
+
+Command Executed: 
+
+```
 Invoke-Pester e2e.Tests.ps1 -Tag "wsl2"   -Output Detailed
 ```
 
