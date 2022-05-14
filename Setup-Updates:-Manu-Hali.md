@@ -39,6 +39,8 @@ output:
 
 **Step: [2.1] Workspace & Applications**
 
+**Step: [2.1.1] Workspace**
+
 command Executed:
 
 ```
@@ -97,31 +99,34 @@ output:
 command Executed:
 
 ```
-Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
+Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
 ```
 
 Output:
 
-![image](https://user-images.githubusercontent.com/94919578/167791161-d3a44ae1-cf0c-48bf-90d3-1e0f7e4ee614.png)
+![image](https://user-images.githubusercontent.com/94919578/168416461-2bc1ee06-c53d-42de-b396-bdc0f6cebb85.png)
+
 
 ------------------------------------------------------------------------------------------------------------------------------------------
+
+**Step: [2.1.2] Prerequisite Checks**
+
 command Executed:
 
 ```
-Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
+Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
+
 ```
 
 output: 
 
-screenshot 1 of 2
+![image](https://user-images.githubusercontent.com/94919578/168416718-2603609e-3515-4cfa-834b-36960fcda06c.png)
 
-![image](https://user-images.githubusercontent.com/94919578/167794992-d33e7fe3-c457-496f-835c-472bc758e132.png)
-
-screenshot 2 of 2
-
-![image](https://user-images.githubusercontent.com/94919578/167795202-cf374447-90f7-4a9c-bf38-8507f02b626c.png)
 
 -----------------------------------------------------------------------------------------------------------------------------------------
+
+**Step: [2.1.3] Applications Setup**
+
 command Executed:
 
 ```
@@ -129,9 +134,10 @@ Invoke-Pester src\lib\Apps.Installer.Tests.ps1 -Output Detailed
 ```
 
 
-Output: Defect
+Output: 
 
-![image](https://user-images.githubusercontent.com/94919578/167803282-aade13b4-b4ff-468c-8f03-50bd878453b2.png)
+![image](https://user-images.githubusercontent.com/94919578/168417119-96065f19-5de9-49d3-9788-57997b87f44a.png)
+
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
@@ -159,7 +165,7 @@ git pull --rebase
 
 output:
 
-![image](https://user-images.githubusercontent.com/94919578/168002163-2d3d7ca2-156a-47bf-b05f-60a04d200b0d.png)
+![image](https://user-images.githubusercontent.com/94919578/168417361-338dbd8a-e9df-416b-ae6c-2adafe16cdba.png)
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
