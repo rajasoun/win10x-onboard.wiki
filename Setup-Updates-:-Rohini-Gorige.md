@@ -1,4 +1,4 @@
-## Prerequisites Checks 
+## 1. Prerequisites Checks 
 
 **Step: [1.1] Windows Version**
 
@@ -77,21 +77,21 @@ Output:
 
 
 ```
-Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
-```
-
-Output: 
-
-![image](https://user-images.githubusercontent.com/102786626/167415423-d6fa8618-aecc-4faa-8e05-af6371a4023b.png)
-
-
-```
 Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
 ```
 
 Output:
 
-<img width="573" alt="21" src="https://user-images.githubusercontent.com/102786626/167415710-70609122-c19a-4494-b1ce-ee0460e0b642.PNG">
+<img width="474" alt="error 1" src="https://user-images.githubusercontent.com/102786626/168427001-fb6d6e19-76df-4818-ad6f-f881cac0b8b2.PNG">
+
+
+```
+Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
+```
+
+Output: 
+
+<img width="425" alt="error 2" src="https://user-images.githubusercontent.com/102786626/168427044-ef4aa1dc-b129-4e74-941e-8bda8dc8c52d.PNG">
 
 
 ```
@@ -275,4 +275,9 @@ Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
 ```
 
 > FYI: Output should not contain any RED
+
+tdd error 1 , 2
+git pull 1 ,2
+hyperv enable new
+
 
