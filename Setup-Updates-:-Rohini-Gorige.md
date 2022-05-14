@@ -1,6 +1,6 @@
 ## 1. Prerequisites Checks 
 
-**Step: [1.1] Windows Version**
+**Step: [1] Windows Version**
 
 Command Executed: 
 
@@ -12,7 +12,7 @@ Output:
 
 <img width="445" alt="windows version" src="https://user-images.githubusercontent.com/102786626/167389714-3ba822b9-b110-40fe-9da7-19f8d7d1e5c8.PNG">
 
-**Step: [1.2] HyperV is Enabled**
+**Step: [2] HyperV is Enabled**
 
 Command Executed:
 
