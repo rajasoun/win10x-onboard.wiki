@@ -12,6 +12,7 @@ Output:
 
 <img width="445" alt="windows version" src="https://user-images.githubusercontent.com/102786626/167389714-3ba822b9-b110-40fe-9da7-19f8d7d1e5c8.PNG">
 
+
 **Step: [2] HyperV is Enabled**
 
 Command Executed:
@@ -61,6 +62,10 @@ Output:
 
 <img width="423" alt="workspace 2" src="https://user-images.githubusercontent.com/102786626/167403771-911f3158-46d7-41be-b1ad-627426d424b4.PNG">
 
+
+Command Executed: 
+
+
 ```
 git clone https://github.com/rajasoun/win10x-onboard
 ```
@@ -68,6 +73,8 @@ git clone https://github.com/rajasoun/win10x-onboard
 Output:
 
 <img width="564" alt="gitclone" src="https://user-images.githubusercontent.com/102786626/167414085-12fecf0c-1fa1-4da3-ad90-cca24844f110.PNG">
+
+Command Executed: 
 
 ```
 cd win10x-onboard
