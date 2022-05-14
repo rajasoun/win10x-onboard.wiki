@@ -194,13 +194,16 @@ Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
 
 Output:
 
-<img width="746" alt="tdd1" src="https://user-images.githubusercontent.com/102786626/167422212-5db31246-4019-48e2-9035-4f44e6852e58.PNG">
+<img width="479" alt="tdd error 1" src="https://user-images.githubusercontent.com/102786626/168428947-2f437549-d69a-4231-9790-a6c1b3a97694.PNG">
+
 
 ```
 Invoke-Pester src\lib\Apps.Installer.Tests.ps1 -Output Detailed
 ```
 
 Output:
+<img width="560" alt="new e2e" src="https://user-images.githubusercontent.com/102786626/168428902-c2d7ea16-9cd2-402b-b97b-d7bce3c431c4.PNG">
+
 
 ```
 Invoke-Pester src\lib\HyperV.Tests.ps1 -Output Detailed
