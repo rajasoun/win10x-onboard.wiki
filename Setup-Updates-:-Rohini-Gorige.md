@@ -1,6 +1,8 @@
 ## 1. Prerequisites Checks 
 
+
 **Step: [1] Windows Version**
+
 
 Command Executed: 
 
@@ -15,6 +17,7 @@ Output:
 
 **Step: [2] HyperV is Enabled**
 
+
 Command Executed:
 
 ```
@@ -25,11 +28,15 @@ Output:
 
 <img width="577" alt="HyperV enable" src="https://user-images.githubusercontent.com/102786626/167391129-786fd60a-94d8-4d40-a77e-286c18f2e277.PNG">
 
+
 ## 2. Setup
+
 
 **Step: [1] Workspace & Applications**
 
+
 **Step: [1.1] Workspace**
+
 
 Command Executed:
 
@@ -62,9 +69,7 @@ Output:
 
 <img width="423" alt="workspace 2" src="https://user-images.githubusercontent.com/102786626/167403771-911f3158-46d7-41be-b1ad-627426d424b4.PNG">
 
-
 Command Executed: 
-
 
 ```
 git clone https://github.com/rajasoun/win10x-onboard
@@ -84,6 +89,7 @@ Output:
 
 ![image](https://user-images.githubusercontent.com/102786626/167404210-0b3189b1-1939-4a4c-8099-47fb662ba11c.png)
 
+Command Executed: 
 
 ```
 Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
@@ -96,6 +102,9 @@ Output:
 
 **Step: [1.2] Prerequisite Checks**
 
+
+Command Executed: 
+
 ```
 Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
 ```
@@ -106,6 +115,9 @@ Output:
 
 
 **Step: [1.3] Applications Setup**
+
+
+Command Executed: 
 
 ```
 Invoke-Pester src\lib\Apps.Installer.Tests.ps1 -Output Detailed
@@ -118,6 +130,9 @@ Output:
 
 **Step: [2] HyperV**
 
+
+Command Executed: 
+
 ```
 Start-Process powershell -Verb runas
 ```
@@ -125,6 +140,8 @@ Start-Process powershell -Verb runas
 Output:
 
 This Command will take us to PowerShell Administrator
+
+Command Executed: 
 
 ```
 git pull --rebase
@@ -134,6 +151,7 @@ Output:
 
 <img width="607" alt="git pull" src="https://user-images.githubusercontent.com/102786626/168429265-33544189-a7d3-4b70-96d1-142b16f856e7.PNG">
 
+Command Executed: 
 
 ```
 .\e2e.ps1 -type hyperv
@@ -146,6 +164,9 @@ Output:
 
 **Step: [3] WSL2 & Kernel Update**
 
+
+Command Executed: 
+
 ```
 Start-Process powershell -Verb runas
 ```
@@ -153,6 +174,8 @@ Start-Process powershell -Verb runas
 Output:
 
 This Command will take us to PowerShell Administrator
+
+Command Executed: 
 
 ```
 .\e2e.ps1 -type wsl
@@ -164,6 +187,7 @@ Output:
 
 
 **Step: [4] Docker Desktop**
+
 
 Output:
 
@@ -178,6 +202,8 @@ Output:
 
 1. Open Git Bash command prompt and output should contain Hello from Docker
 
+Command Executed: 
+
 ```
 docker run --rm hello-world
 ```
@@ -188,6 +214,9 @@ Output:
 
 
 **Step: [1.2] Bash Test: Check the Speed of the Internet using Bash Script
+
+
+Command Executed: 
 
 ```
 MSYS_NO_PATHCONV=1  docker run --rm rajasoun/speedtest:0.1.0 "/go/bin/speedtest-go"
@@ -200,7 +229,11 @@ Output:
 
 ## 3. Test
 
+
 **Step: [1] TDD Scripts**
+
+
+Command Executed: 
 
 ```
 Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
@@ -210,6 +243,7 @@ Output:
 
 <img width="479" alt="tdd error 1" src="https://user-images.githubusercontent.com/102786626/168428947-2f437549-d69a-4231-9790-a6c1b3a97694.PNG">
 
+Command Executed: 
 
 ```
 Invoke-Pester src\lib\Apps.Installer.Tests.ps1 -Output Detailed
@@ -219,6 +253,7 @@ Output:
 
 <img width="560" alt="new e2e" src="https://user-images.githubusercontent.com/102786626/168428902-c2d7ea16-9cd2-402b-b97b-d7bce3c431c4.PNG">
 
+Command Executed: 
 
 ```
 Invoke-Pester src\lib\HyperV.Tests.ps1 -Output Detailed
@@ -227,6 +262,8 @@ Invoke-Pester src\lib\HyperV.Tests.ps1 -Output Detailed
 Output:
 
 <img width="701" alt="tdd3" src="https://user-images.githubusercontent.com/102786626/167424843-dc80022f-93af-40bc-8044-7a578bfdb9c4.PNG">
+
+Command Executed: 
 
 ```
 Invoke-Pester src\lib\Wsl.Tests.ps1 -Output Detailed
@@ -239,6 +276,9 @@ Output:
 
 **Step: [2] ATDD Scripts**
 
+
+Command Executed: 
+
 ```
 Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
 ```
@@ -247,6 +287,7 @@ Output:
 
 <img width="550" alt="3 2 1 attd 1" src="https://user-images.githubusercontent.com/102786626/168429022-c2169611-e4b0-4342-b554-f7eab6dc78fc.PNG">
 
+Command Executed: 
 
 ```
 Invoke-Pester e2e.Tests.ps1 -Tag "apps"   -Output Detailed
@@ -256,6 +297,8 @@ Output:
 
 <img width="522" alt="atdd22" src="https://user-images.githubusercontent.com/102786626/167429047-648f1628-8415-40e1-99dd-232c8150793a.PNG">
 
+Command Executed: 
+
 ```
 Invoke-Pester e2e.Tests.ps1 -Tag "hyperv" -Output Detailed
 ```
@@ -263,6 +306,8 @@ Invoke-Pester e2e.Tests.ps1 -Tag "hyperv" -Output Detailed
 Output:
 
 <img width="532" alt="atdd33" src="https://user-images.githubusercontent.com/102786626/167428815-b62ea697-40f9-45ba-9f51-c8c770d9d541.PNG">
+
+Command Executed: 
 
 ```
 Invoke-Pester e2e.Tests.ps1 -Tag "wsl2"   -Output Detailed
