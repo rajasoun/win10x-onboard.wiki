@@ -119,7 +119,7 @@ git pull --rebase
 
 Output:
 
-<img width="668" alt="111" src="https://user-images.githubusercontent.com/102786626/167418960-78181c3b-fdfc-4299-84dd-bd6e71ef35b0.PNG">
+<img width="607" alt="git pull" src="https://user-images.githubusercontent.com/102786626/168429265-33544189-a7d3-4b70-96d1-142b16f856e7.PNG">
 
 
 ```
