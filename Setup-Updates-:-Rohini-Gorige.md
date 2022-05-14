@@ -202,6 +202,7 @@ Invoke-Pester src\lib\Apps.Installer.Tests.ps1 -Output Detailed
 ```
 
 Output:
+
 <img width="560" alt="new e2e" src="https://user-images.githubusercontent.com/102786626/168428902-c2d7ea16-9cd2-402b-b97b-d7bce3c431c4.PNG">
 
 
@@ -230,7 +231,8 @@ Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
 
 Output:
 
-<img width="548" alt="attd11" src="https://user-images.githubusercontent.com/102786626/167426823-d6c6057e-f97a-45f8-b116-11af7ca4daa0.PNG">
+<img width="550" alt="3 2 1 attd 1" src="https://user-images.githubusercontent.com/102786626/168429022-c2169611-e4b0-4342-b554-f7eab6dc78fc.PNG">
+
 
 ```
 Invoke-Pester e2e.Tests.ps1 -Tag "apps"   -Output Detailed
