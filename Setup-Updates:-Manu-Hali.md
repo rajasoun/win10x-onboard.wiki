@@ -143,6 +143,9 @@ Output:
 
 **Step: [2.2] Hyper-V**
 
+
+**1. In Powershell window Run following commands following commands to setup HyperV.** 
+
 command Executed:
 
 ```
@@ -167,6 +170,9 @@ output:
 
 ![image](https://user-images.githubusercontent.com/94919578/168417361-338dbd8a-e9df-416b-ae6c-2adafe16cdba.png)
 
+![image](https://user-images.githubusercontent.com/94919578/168418161-1fb3e1a9-7596-48b5-bd1b-67d3e3d2b098.png)
+
+
 ---------------------------------------------------------------------------------------------------------------------------------------
 
 command Executed:
@@ -177,26 +183,42 @@ command Executed:
 
 output:
 
-![image](https://user-images.githubusercontent.com/94919578/168002786-513823bb-9d41-4dbe-881d-3f7a1dea6d8b.png)
+![image](https://user-images.githubusercontent.com/94919578/168418108-d7907ffd-a634-4d75-a82c-11812aa4e63d.png)
 
+Restart Your computer
 
 -----------------------------------------------------------------------------------------------------------------------------------------
+**2. After Restarting Windows, search for Turn Windows features on or off in the Start Menu search bar and open it.**
+
+![image](https://user-images.githubusercontent.com/94919578/168418822-e423d865-cc27-4ae9-9c27-2dd12d615d4d.png)
+
+
+**3. In the Windows Features , Please check the check boxes before ```Hyper-V```, ```Virtual Machine Platform``` and ```Windows Hypervisor Platform``` (Highlighted in below image) . Then click OK. This will also take some time.**
+
+![image](https://user-images.githubusercontent.com/94919578/168418499-667c2ad4-444e-4421-b8b7-bb34f932e28c.png)
+
+ Now, Restart is necessary.
+
 **Step: [2.3]  WSL2 & Kernel Update**
 
 command Executed:
 
 ```
 Start-Process powershell -Verb runas
+```
+
+The above command Opens Powershell as Administrator.
+In Administrator powershell Execute the below command.
+
+```
 .\e2e.ps1 -type wsl
 ```
 
 output: 
 
-![image](https://user-images.githubusercontent.com/94919578/167807989-a91eb001-73d3-4459-a18e-632500cbe9be.png)
+![image](https://user-images.githubusercontent.com/94919578/168419146-b3912a17-7fc8-433e-97c3-17d9ae10bba7.png)
 
-Output After Executing the same command after Restart:
-
-![image](https://user-images.githubusercontent.com/94919578/167811109-cf1b8a65-0d72-4e3a-b151-f34c81724f9b.png)
+Now, Restart your computer.
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 **Step: [2.4]  Install Docker Desktop For Windows**
