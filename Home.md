@@ -7,7 +7,7 @@ Laptop setup for Developer with Docker Desktop & Applications.
 | Team Member         | Environment | Laptop Refresh | [Prerequisites Checks][1] | [Setup][2] | [Test][3] |
 | ------------------- | ----------- | -------------- | ------------------------- | ---------- | --------- |
 | [Ajit Kumar][11]    | macOS       | ✅             | ✅                         | ✅         | ✅        |
-| [Manu Hali][12]     | Windows     | ✅             | ❌                         | ❌         | ❌        |
+| [Manu Hali][12]     | Windows     | ✅             | ✅                         | ✅         | ❌        |
 | [Pratim Sil][13]    | Windows     | ✅             | ❌                         | ❌         | ❌        |
 | [Rohini Gorige][14] | Windows     | ✅             | ✅                         | ✅         | ✅        |
 
