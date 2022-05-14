@@ -24,7 +24,7 @@ Output:
 
 <img width="577" alt="HyperV enable" src="https://user-images.githubusercontent.com/102786626/167391129-786fd60a-94d8-4d40-a77e-286c18f2e277.PNG">
 
-## Setup
+## 2. Setup
 
 **Step: [2.1] Workspace & Applications**
 
@@ -184,7 +184,7 @@ Output:
 <img width="474" alt="new 1" src="https://user-images.githubusercontent.com/102786626/167545344-5e1d80fd-562d-432a-9ede-7ed30661d1cd.PNG">
 
 
-## Test
+## 3. Test
 
 **Step: [3.1] TDD Scripts**
 
