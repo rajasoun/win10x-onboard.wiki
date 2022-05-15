@@ -240,6 +240,21 @@ output:
 ![image](https://user-images.githubusercontent.com/98005780/168485942-1816af82-27e1-4588-a44d-8c40988190e2.png)
 
 
+##  3. Test
+
+**Step: [3.1]  TDD Scripts**
+
+Command Executed:
+
+```
+Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
+```
+
+Output:
+
+
+
+
 
 
 
