@@ -252,6 +252,44 @@ Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
 
 Output:
 
+![image](https://user-images.githubusercontent.com/98005780/168486393-515f28ab-dc2f-4cf7-9562-4448d1961c01.png)
+
+![image](https://user-images.githubusercontent.com/98005780/168486442-e9108419-7282-4238-9afc-76faef11c8b6.png)
+
+
+Command Executed:
+
+```
+Invoke-Pester src\lib\Apps.Installer.Tests.ps1 -Output Detailed
+```
+
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/168486546-5f3c05a6-1cfb-4fa8-9179-a66535443d12.png)
+
+
+Command Executed:
+
+```
+Invoke-Pester src\lib\HyperV.Tests.ps1 -Output Detailed
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/98005780/168486633-449a6258-2aff-4923-9467-01676a383fb7.png)
+
+
+Command Executed:
+
+```
+Invoke-Pester src\lib\Wsl.Tests.ps1 -Output Detailed
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/98005780/168486707-f0060bfa-6634-4559-bae2-7f84ad2b9100.png)
+
+
 
 
 
