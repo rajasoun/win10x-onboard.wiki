@@ -185,7 +185,7 @@ command Executed:
 
 ```
 Start-Process powershell.exe -verb runAs -ArgumentList '-NoExit','-Command','cd ~\workspace\win10x-onboard'
-.\e2e.ps1 -type wsl
+
 
 ```
 
@@ -201,6 +201,44 @@ output:
 ![image](https://user-images.githubusercontent.com/98005780/168484005-516ad05e-8db3-4592-9e73-3f3fd3d9bd4e.png)
 
 Now, Restart your computer.
+
+
+**Step: [2.4]  Install [ Docker Desktop For Windows](https://docs.docker.com/desktop/windows/install/)**
+
+ Installed  Docker Desktop
+
+![image](https://user-images.githubusercontent.com/98005780/168485510-9424cd5d-2199-4d08-913d-cc20c6f24e4c.png)
+
+
+**Step: [2.5]  Test Docker Setup**
+
+1. Docker Test: Open Git Bash command prompt and Run the below command
+
+
+command Executed:
+
+```
+docker run --rm hello-world
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/98005780/168485817-4ea7f338-f04f-4f35-b3ff-31a407f2d2e1.png)
+
+--------------------------------------------------------------------------------------------------------------------------------------
+
+**2. Check the Speed of the Internet using docker**
+
+command Executed:
+
+```
+MSYS_NO_PATHCONV=1  docker run --rm rajasoun/speedtest:0.1.0 "/go/bin/speedtest-go"
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/98005780/168485942-1816af82-27e1-4588-a44d-8c40988190e2.png)
+
 
 
 
