@@ -291,6 +291,32 @@ output:
 
 
 
+**Step: [3.2]  ATDD Scripts**
+
+Command Executed:
+
+```
+Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/98005780/168486919-04a46cba-8ef2-49cd-9bdb-bdb814ec0ab9.png)
+
+
+Command Executed:
+
+```
+Invoke-Pester e2e.Tests.ps1 -Tag "apps"   -Output Detailed
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/98005780/168486955-6502c32e-1760-4aad-9778-43d2abb582f6.png)
+
+
+
+
 
 
 
