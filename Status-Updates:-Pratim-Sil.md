@@ -121,6 +121,47 @@ Output:
 ![image](https://user-images.githubusercontent.com/98005780/168461992-2de5e7de-d232-4b34-a29b-405773ad37e4.PNG)
 
 
+**Step: [2.2] Hyper-V**
+
+
+**1. In Powershell window Run following commands following commands to setup HyperV.** 
+
+command Executed:
+
+```
+Start-Process powershell.exe -verb runAs -ArgumentList '-NoExit','-Command','cd ~\workspace\win10x-onboard'
+
+```
+output: Above command will open PowerShell as administrator
+
+
+-----------------------------------------------------------------------------------------------------------------------------------
+command Executed:
+
+```
+git pull --rebase
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/98005780/168482661-580773f8-eeda-42d6-b0c6-efedd6c5455c.png)
+
+
+---------------------------------------------------------------------------------------------------------------------------------------
+
+command Executed:
+
+```
+.\e2e.ps1 -type hyperv
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/98005780/168482773-8ff2cc82-22d5-4f33-8435-4938e2ce4e2e.png)
+
+
+
+
 
  
 > Refer [uploading an image to GitHub Wiki](https://github.com/rajasoun/win10x-onboard/wiki/Help:-GitHub-Wiki#uploading-image-to-wiki)
