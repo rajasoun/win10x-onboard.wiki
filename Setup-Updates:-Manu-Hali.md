@@ -26,12 +26,12 @@ Output:
 command Executed:
 
 ```
-systeminfo
+systeminfo /fo csv | ConvertFrom-Csv | select OS*, System*, Hotfix*,Hyper-V* | Format-List
 ```
 
 output:
 
-![image](https://user-images.githubusercontent.com/94919578/167999978-752aac04-b304-4821-b45a-fbef012cb461.png)
+![image](https://user-images.githubusercontent.com/94919578/168490976-a619e4d7-1e38-411a-afc3-9e63ec83a7d8.png)
 
 
 ----------------------------------------------------------------------------------------------------------------------------------------
@@ -189,126 +189,42 @@ Restart Your computer
 
 **Step: [2.3]  WSL2 & Kernel Update**
 
+Switch to Elevated Previlage
+
 command Executed:
 
 ```
-Start-Process powershell -Verb runas
+.\e2e.ps1 elevate
 ```
+Output:
 
-The above command Opens Powershell as Administrator.
-In Administrator powershell Execute the below command.
+![image](https://user-images.githubusercontent.com/94919578/168490190-b9ef80a5-aaef-4473-9506-6cc2a7456d7a.png)
+
+Now, In the New Elevated Powershell as Administrator Run the below command to setup WSL, WSL2 Kernel Update
 
 ```
-.\e2e.ps1 -type wsl
+.\e2e.ps1 wsl
 ```
 
 output: 
 
-![image](https://user-images.githubusercontent.com/94919578/168419146-b3912a17-7fc8-433e-97c3-17d9ae10bba7.png)
+![image](https://user-images.githubusercontent.com/94919578/168490277-0f2d7786-5138-4a1a-80a8-2f7b260b3c05.png)
 
 Now, Restart your computer.
 
 ----------------------------------------------------------------------------------------------------------------------------------------
-**Step: [2.4]  Install [ Docker Desktop For Windows](https://docs.docker.com/desktop/windows/install/)**
-**Step: [2.2] Hyper-V**
 
-
-**1. In Powershell window Run following commands following commands to setup HyperV.** 
-
-command Executed:
-
-```
-Start-Process powershell -Verb runas
-```
-output:
-
-![image](https://user-images.githubusercontent.com/94919578/168002561-ab4a1748-30c6-47c2-943c-bc977a8a9758.png)
-
-Above command will open the Powershell as Administrator, like in the below image.
-
-![image](https://user-images.githubusercontent.com/94919578/168002620-f81a492b-374e-49a7-921f-f913f7b5f18a.png)
-
------------------------------------------------------------------------------------------------------------------------------------
-command Executed:
-
-```
-git pull --rebase
-```
-
-output:
-
-![image](https://user-images.githubusercontent.com/94919578/168417361-338dbd8a-e9df-416b-ae6c-2adafe16cdba.png)
-
-![image](https://user-images.githubusercontent.com/94919578/168418161-1fb3e1a9-7596-48b5-bd1b-67d3e3d2b098.png)
-
-
----------------------------------------------------------------------------------------------------------------------------------------
-
-command Executed:
-
-```
-.\e2e.ps1 -type hyperv
-```
-
-output:
-
-![image](https://user-images.githubusercontent.com/94919578/168418108-d7907ffd-a634-4d75-a82c-11812aa4e63d.png)
-
-Restart Your computer
-
------------------------------------------------------------------------------------------------------------------------------------------
-**2. After Restarting Windows, search for Turn Windows features on or off in the Start Menu search bar and open it.**
-
-![image](https://user-images.githubusercontent.com/94919578/168418822-e423d865-cc27-4ae9-9c27-2dd12d615d4d.png)
-
-
-**3. In the Windows Features , Please check the check boxes before ```Hyper-V```, ```Virtual Machine Platform``` and ```Windows Hypervisor Platform``` (Highlighted in below image) . Then click OK. This will also take some time.**
-
-![image](https://user-images.githubusercontent.com/94919578/168418499-667c2ad4-444e-4421-b8b7-bb34f932e28c.png)
-
- Now, Restart is necessary.
-
-**Step: [2.3]  WSL2 & Kernel Update**
-
-command Executed:
-
-```
-Start-Process powershell -Verb runas
-```
-
-The above command Opens Powershell as Administrator.
-In Administrator powershell Execute the below command.
-
-```
-.\e2e.ps1 -type wsl
-```
-
-output: 
-
-![image](https://user-images.githubusercontent.com/94919578/168419146-b3912a17-7fc8-433e-97c3-17d9ae10bba7.png)
-
-Now, Restart your computer.
-
-----------------------------------------------------------------------------------------------------------------------------------------
 **Step: [2.4]  Install [ Docker Desktop For Windows](https://docs.docker.com/desktop/windows/install/)**
 
  Installed  Docker Desktop
 
 ![image](https://user-images.githubusercontent.com/94919578/168420195-137f1d64-3d38-4ce8-8389-96acc0b1980a.png)
+
 ----------------------------------------------------------------------------------------------------------------------------------------
+
 **Step: [2.5]  Test Docker Setup**
 
-**1. Docker Test: Open Git Bash command prompt and Run the below command **
-
-command Executed:
-
- Installed  Docker Desktop
-
-![image](https://user-images.githubusercontent.com/94919578/168420195-137f1d64-3d38-4ce8-8389-96acc0b1980a.png)
-----------------------------------------------------------------------------------------------------------------------------------------
-**Step: [2.5]  Test Docker Setup**
-
-**1. Docker Test: Open Git Bash command prompt and Run the below command **
+**1. Docker Test: Open Git Bash command prompt and Run the below command**
 
 command Executed:
 
@@ -365,6 +281,21 @@ Output:
 
 -------------------------------------------------------------------------------------------------------------------------------------
 
+Switch to Elevated Privilege
+
+Command Executed:
+
+```
+.\e2e.ps1 elevate
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/94919578/168490512-afa0b4fb-7348-4ca6-bb95-77ec77a6e224.png)
+
+
+In the New Elevated Powershell as Administrator
+
 Command Executed:
 
 ```
@@ -373,19 +304,19 @@ Invoke-Pester src\lib\HyperV.Tests.ps1 -Output Detailed
 
 output:
 
-![image](https://user-images.githubusercontent.com/94919578/168420923-239f05a8-2309-4ee1-bd35-e1303ad81c59.png)
+![image](https://user-images.githubusercontent.com/94919578/168490558-6e70b8e8-3e0b-43bc-89bf-25957c37a324.png)
 
 
---------------------------------------------------------------------------------------------------------------------------------------
 Command Executed:
 
 ```
 Invoke-Pester src\lib\Wsl.Tests.ps1 -Output Detailed
 ```
 
-output:
+Output:
 
-![image](https://user-images.githubusercontent.com/94919578/168421027-2476a794-fcfd-4708-bdd6-eaed7f23f7ef.png)
+![image](https://user-images.githubusercontent.com/94919578/168490626-87f743c4-6f28-4df3-ba76-c779566e6f3b.png)
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 **Step: [3.2]  ATDD Scripts**
@@ -398,7 +329,7 @@ Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
 
 output:
 
-![image](https://user-images.githubusercontent.com/94919578/168421108-6a376d2e-aa25-40e4-b354-9a59c8d17cc3.png)
+![image](https://user-images.githubusercontent.com/94919578/168490685-16b2f47e-c735-4170-ae79-9598adfe28f9.png)
 
 --------------------------------------------------------------------------------------------------------------------------------------
 Command Executed:
@@ -409,29 +340,6 @@ Invoke-Pester e2e.Tests.ps1 -Tag "apps"   -Output Detailed
 
 output:
 
-![image](https://user-images.githubusercontent.com/94919578/168421183-1add29d0-60c7-4181-b497-66bc7ec097a9.png)
+![image](https://user-images.githubusercontent.com/94919578/168490726-cb0f8fb0-d6cf-422c-8c9d-60611798585a.png)
 
 --------------------------------------------------------------------------------------------------------------------------------------
-Command Executed:
-
-```
-Invoke-Pester e2e.Tests.ps1 -Tag "hyperv" -Output Detailed
-```
-
-output:
-
-![image](https://user-images.githubusercontent.com/94919578/168421270-b613901d-6954-43cc-8f05-c9f7136baa41.png)
-
---------------------------------------------------------------------------------------------------------------------------------------
-
-Command Executed:
-
-```
-Invoke-Pester e2e.Tests.ps1 -Tag "wsl2"   -Output Detailed
-```
-
-output:
-
-![image](https://user-images.githubusercontent.com/94919578/168421309-a40f0d81-bb05-42bd-b8f6-69b93cb44f9e.png)
-
-----------------------------------------------------------------------------------------------------------------------------------------
