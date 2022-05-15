@@ -222,6 +222,97 @@ Now, Restart your computer.
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 **Step: [2.4]  Install [ Docker Desktop For Windows](https://docs.docker.com/desktop/windows/install/)**
+**Step: [2.2] Hyper-V**
+
+
+**1. In Powershell window Run following commands following commands to setup HyperV.** 
+
+command Executed:
+
+```
+Start-Process powershell -Verb runas
+```
+output:
+
+![image](https://user-images.githubusercontent.com/94919578/168002561-ab4a1748-30c6-47c2-943c-bc977a8a9758.png)
+
+Above command will open the Powershell as Administrator, like in the below image.
+
+![image](https://user-images.githubusercontent.com/94919578/168002620-f81a492b-374e-49a7-921f-f913f7b5f18a.png)
+
+-----------------------------------------------------------------------------------------------------------------------------------
+command Executed:
+
+```
+git pull --rebase
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/94919578/168417361-338dbd8a-e9df-416b-ae6c-2adafe16cdba.png)
+
+![image](https://user-images.githubusercontent.com/94919578/168418161-1fb3e1a9-7596-48b5-bd1b-67d3e3d2b098.png)
+
+
+---------------------------------------------------------------------------------------------------------------------------------------
+
+command Executed:
+
+```
+.\e2e.ps1 -type hyperv
+```
+
+output:
+
+![image](https://user-images.githubusercontent.com/94919578/168418108-d7907ffd-a634-4d75-a82c-11812aa4e63d.png)
+
+Restart Your computer
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+**2. After Restarting Windows, search for Turn Windows features on or off in the Start Menu search bar and open it.**
+
+![image](https://user-images.githubusercontent.com/94919578/168418822-e423d865-cc27-4ae9-9c27-2dd12d615d4d.png)
+
+
+**3. In the Windows Features , Please check the check boxes before ```Hyper-V```, ```Virtual Machine Platform``` and ```Windows Hypervisor Platform``` (Highlighted in below image) . Then click OK. This will also take some time.**
+
+![image](https://user-images.githubusercontent.com/94919578/168418499-667c2ad4-444e-4421-b8b7-bb34f932e28c.png)
+
+ Now, Restart is necessary.
+
+**Step: [2.3]  WSL2 & Kernel Update**
+
+command Executed:
+
+```
+Start-Process powershell -Verb runas
+```
+
+The above command Opens Powershell as Administrator.
+In Administrator powershell Execute the below command.
+
+```
+.\e2e.ps1 -type wsl
+```
+
+output: 
+
+![image](https://user-images.githubusercontent.com/94919578/168419146-b3912a17-7fc8-433e-97c3-17d9ae10bba7.png)
+
+Now, Restart your computer.
+
+----------------------------------------------------------------------------------------------------------------------------------------
+**Step: [2.4]  Install [ Docker Desktop For Windows](https://docs.docker.com/desktop/windows/install/)**
+
+ Installed  Docker Desktop
+
+![image](https://user-images.githubusercontent.com/94919578/168420195-137f1d64-3d38-4ce8-8389-96acc0b1980a.png)
+----------------------------------------------------------------------------------------------------------------------------------------
+**Step: [2.5]  Test Docker Setup**
+
+**1. Docker Test: Open Git Bash command prompt and Run the below command **
+
+command Executed:
 
  Installed  Docker Desktop
 
