@@ -146,44 +146,32 @@ Output:
 
 **1. In Powershell window Run following commands following commands to setup HyperV.** 
 
+First, Switch to Elevated Privilege, 
+
 command Executed:
 
 ```
-Start-Process powershell -Verb runas
+.\e2e.ps1 elevate
 ```
+
 output:
 
-![image](https://user-images.githubusercontent.com/94919578/168002561-ab4a1748-30c6-47c2-943c-bc977a8a9758.png)
+![image](https://user-images.githubusercontent.com/94919578/168489919-f4b4d83f-c04a-472e-ac60-d689e836d414.png)
 
-Above command will open the Powershell as Administrator, like in the below image.
-
-![image](https://user-images.githubusercontent.com/94919578/168002620-f81a492b-374e-49a7-921f-f913f7b5f18a.png)
 
 -----------------------------------------------------------------------------------------------------------------------------------
-command Executed:
 
-```
-git pull --rebase
-```
-
-output:
-
-![image](https://user-images.githubusercontent.com/94919578/168417361-338dbd8a-e9df-416b-ae6c-2adafe16cdba.png)
-
-![image](https://user-images.githubusercontent.com/94919578/168418161-1fb3e1a9-7596-48b5-bd1b-67d3e3d2b098.png)
-
-
----------------------------------------------------------------------------------------------------------------------------------------
+Now, In the New Elevated PowerShell as Administrator Execute the command below
 
 command Executed:
 
 ```
-.\e2e.ps1 -type hyperv
+.\e2e.ps1 hyperv
 ```
 
 output:
 
-![image](https://user-images.githubusercontent.com/94919578/168418108-d7907ffd-a634-4d75-a82c-11812aa4e63d.png)
+![image](https://user-images.githubusercontent.com/94919578/168490043-e3608530-b93d-4953-a2a7-43177d7d86af.png)
 
 Restart Your computer
 
