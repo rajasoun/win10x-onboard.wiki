@@ -110,7 +110,7 @@ output:
 
 
 
-Step: [2.1.3] Applications Setup
+**Step: [2.1.3] Applications Setup**
 
 command Executed:
 
@@ -140,6 +140,7 @@ command Executed:
 
 ```
 git pull --rebase
+
 ```
 
 output:
@@ -158,6 +159,48 @@ command Executed:
 output:
 
 ![image](https://user-images.githubusercontent.com/98005780/168482773-8ff2cc82-22d5-4f33-8435-4938e2ce4e2e.png)
+
+
+Restart Your computer
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+**2. After Restarting Windows, search for Turn Windows features on or off in the Start Menu search bar and open it.**
+
+![image](https://user-images.githubusercontent.com/94919578/168418822-e423d865-cc27-4ae9-9c27-2dd12d615d4d.png)
+
+
+**3. In the Windows Features , Please check the check boxes before ```Hyper-V```, ```Virtual Machine Platform``` and ```Windows Hypervisor Platform``` . Then click OK. This will also take some time.**
+
+
+![image](https://user-images.githubusercontent.com/98005780/168483883-fd6fd36f-07d8-4bf2-81e5-16e3d30914f3.png)
+
+
+ Now, Restart is necessary.
+
+
+
+**Step: [2.3]  WSL2 & Kernel Update**
+
+command Executed:
+
+```
+Start-Process powershell.exe -verb runAs -ArgumentList '-NoExit','-Command','cd ~\workspace\win10x-onboard'
+.\e2e.ps1 -type wsl
+
+```
+
+Output : The above command Opens PowerShell as Administrator.
+Administrator PowerShell Execute the below command.
+
+```
+.\e2e.ps1 -type wsl
+```
+
+output: 
+
+![image](https://user-images.githubusercontent.com/98005780/168484005-516ad05e-8db3-4592-9e73-3f3fd3d9bd4e.png)
+
+Now, Restart your computer.
 
 
 
