@@ -152,7 +152,7 @@ exit
 <u>Command</u>
 
 ```
-Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
+.\e2e.ps1 apps-setup-test
 ```
 
 <u>Output</u>
@@ -162,36 +162,16 @@ Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
 
 <u>Command</u>
 
-```
-Invoke-Pester src\lib\Apps.Installer.Tests.ps1 -Output Detailed
-```
-
-<u>Output</u>
-
-
-**Step: [3.1.3] HyperV Tests**
-
-<u>Command</u>
-
+```sh
+.\e2e.ps1 elevate
 ```
 
-Invoke-Pester src\lib\HyperV.Tests.ps1 -Output Detailed
+In the New Elevated Powershell as Administrator
+```sh
+.\e2e.ps1 system-setup-test
 ```
 
 <u>Output</u>
-
-
-**Step: [3.1.4] WSL2 Tests**
-
-<u>Command</u>
-
-```
-
-Invoke-Pester src\lib\Wsl.Tests.ps1 -Output Detailed
-```
-
-<u>Output</u>
-
 
 ### 3.2 ATDD Scripts 
 
@@ -205,7 +185,6 @@ Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
 
 <u>Output</u>
 
-**Step: [3.2.2] Application Tests**
 
 <u>Command</u> 
 
@@ -215,22 +194,3 @@ Invoke-Pester e2e.Tests.ps1 -Tag "apps"   -Output Detailed
 
 <u>Output</u>
 
-**Step: [3.2.3] HyperV Tests**
-
-<u>Command</u>
-
-```
-Invoke-Pester e2e.Tests.ps1 -Tag "hyperv" -Output Detailed
-```
-
-<u>Output</u>
-
-**Step: [3.2.3] WSL2 Tests**
-
-<u>Command</u> 
-
-```
-Invoke-Pester e2e.Tests.ps1 -Tag "wsl2"   -Output Detailed
-```
-
-<u>Output</u>
