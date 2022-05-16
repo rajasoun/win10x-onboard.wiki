@@ -67,7 +67,50 @@ Output:
 ![image](https://user-images.githubusercontent.com/98005780/168587410-764bda1d-061e-4e3a-a359-5b089f1c9f9c.png)
 
 
+Command:
 
+```
+cd ~\workspace
+```
+
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/168587410-764bda1d-061e-4e3a-a359-5b089f1c9f9c.png)
+
+
+Command:
+
+```
+git clone https://github.com/rajasoun/win10x-onboard
+```
+
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/168588109-08870b8b-ab7e-4c1a-b6fd-4c2f9fbeb6f4.PNG)
+
+
+Command:
+
+```
+cd win10x-onboard
+```
+
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/168588491-ebd61015-0175-4775-beb2-9b7d846193a5.png)
+
+
+Command:
+
+```
+Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
+```
+
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/168589072-4855b627-92a1-4296-9688-5cefe32330e8.png)
+
+![image](https://user-images.githubusercontent.com/98005780/168589306-a932f0a2-3fc3-4f6f-944d-6e87eafd4d5f.png)
 
 
 
