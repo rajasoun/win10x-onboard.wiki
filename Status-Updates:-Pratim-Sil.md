@@ -1,4 +1,4 @@
-Environment: Windows 
+## Environment: Windows 
 
 Reference: [README](https://github.com/rajasoun/win10x-onboard/blob/main/README.md)
 
@@ -22,6 +22,7 @@ Command:
 
 ```
 systeminfo /fo csv | ConvertFrom-Csv | select OS*, System*, Hotfix*,Hyper-V* | Format-List
+
 ```
 Output:
 
@@ -66,16 +67,6 @@ Output:
 
 ![image](https://user-images.githubusercontent.com/98005780/168587410-764bda1d-061e-4e3a-a359-5b089f1c9f9c.png)
 
-
-Command:
-
-```
-cd ~\workspace
-```
-
-Output:
-
-![image](https://user-images.githubusercontent.com/98005780/168587410-764bda1d-061e-4e3a-a359-5b089f1c9f9c.png)
 
 
 Command:
@@ -122,17 +113,27 @@ Command:
 .\e2e.ps1 apps
 ```
 
-<u>Output</u>
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/168591031-509a3803-3525-4293-9331-fbb56d6f52af.png)
+
+![image](https://user-images.githubusercontent.com/98005780/168591230-0cf24999-4695-48ed-8622-42097d843122.png)
+
+
+
 
 **Step: [2.1.3] Check Applications Setup**
 
-<u>Command</u>
+Command:
 
 ```
 .\e2e.ps1 apps-setup-test
 ```
 
-<u>Output</u>
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/168593294-a84629ff-9f7e-4fa5-9ea2-c6cb3c44e6d5.png)
+
 
 ### 2.2 HyperV
 
