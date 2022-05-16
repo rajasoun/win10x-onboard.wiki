@@ -2,7 +2,7 @@
 
 **Step: [1.1] Windows Version**
 
-command executed-
+command executed:
 
 ```
 Get-ComputerInfo | select WindowsProductName, WindowsVersion
@@ -14,7 +14,7 @@ output -
 
 **Step 1.2  HyperV is Enabled**
 
-command executed-
+command executed:
 
 ```
 systeminfo
