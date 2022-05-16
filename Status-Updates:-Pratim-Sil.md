@@ -6,20 +6,26 @@ Reference: [README](https://github.com/rajasoun/win10x-onboard/blob/main/README.
 
 **Step: [1.1] Windows Version**
 
-<u>Command</u>
+Command:
 ```
 Get-ComputerInfo | select WindowsProductName, WindowsVersion
 ```
-<u>Output</u>
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/168585880-fb46a496-b2ee-46bf-a644-b7b7ae9ed091.png)
 
 
-**Step: [1.2] HyperV is Enabled**
 
-<u>Command</u>
+**Step: [1.2] Hyper-V is Enabled**
+
+Command:
+
 ```
 systeminfo /fo csv | ConvertFrom-Csv | select OS*, System*, Hotfix*,Hyper-V* | Format-List
 ```
-<u>Output</u>
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/168586155-447a64ed-f190-421b-89ef-a4061f3ebe80.png)
 
 
 ## 2. Setup
@@ -28,21 +34,46 @@ systeminfo /fo csv | ConvertFrom-Csv | select OS*, System*, Hotfix*,Hyper-V* | F
 
 **Step: [2.1.1] Workspace**
 
-<u>Command</u>
+Command:
+
 ```
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope currentuser
-iwr -useb https://raw.githubusercontent.com/rajasoun/win10x-onboard/main/e2e.ps1 | iex
-cd ~\workspace
-git clone https://github.com/rajasoun/win10x-onboard
-cd win10x-onboard
-Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
 ```
 
-<u>Output</u>
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/168586541-e82c40de-2a48-4971-9733-5a7aeac05596.png)
+
+
+Command:
+
+```
+iwr -useb https://raw.githubusercontent.com/rajasoun/win10x-onboard/main/e2e.ps1 | iex
+```
+
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/168586927-4545c2ce-78e8-4f62-bb9a-360bd0fb8558.png)
+
+
+Command:
+
+```
+cd ~\workspace
+```
+
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/168587410-764bda1d-061e-4e3a-a359-5b089f1c9f9c.png)
+
+
+
+
+
 
 **Step: [2.1.2] Applications Setup**
 
-<u>Command</u>
+Command:
 
 ```
 .\e2e.ps1 apps
