@@ -17,7 +17,7 @@ Get-ComputerInfo | select WindowsProductName, WindowsVersion
 
 <u>Command</u>
 ```
-systeminfo
+systeminfo /fo csv | ConvertFrom-Csv | select OS*, System*, Hotfix*,Hyper-V* | Format-List
 ```
 <u>Output</u>
 
