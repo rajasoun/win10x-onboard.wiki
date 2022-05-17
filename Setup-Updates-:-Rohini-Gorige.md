@@ -297,24 +297,7 @@ Output:
 
 <img width="522" alt="atdd22" src="https://user-images.githubusercontent.com/102786626/167429047-648f1628-8415-40e1-99dd-232c8150793a.PNG">
 
-Command Executed: 
 
-```
-Invoke-Pester e2e.Tests.ps1 -Tag "hyperv" -Output Detailed
-```
 
-Output:
-
-<img width="532" alt="atdd33" src="https://user-images.githubusercontent.com/102786626/167428815-b62ea697-40f9-45ba-9f51-c8c770d9d541.PNG">
-
-Command Executed: 
-
-```
-Invoke-Pester e2e.Tests.ps1 -Tag "wsl2"   -Output Detailed
-```
-
-Output:
-
-<img width="548" alt="attd4" src="https://user-images.githubusercontent.com/102786626/167428573-03d38a7d-9095-4bfa-ab5c-4bc0879b7dbb.PNG">
 
 
