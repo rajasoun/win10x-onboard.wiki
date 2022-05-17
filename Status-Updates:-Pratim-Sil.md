@@ -139,18 +139,37 @@ Output:
 
 **Step: [2.2.1] Enable HyperV**
 
-<u>Command</u> 
+
+**1. In PowerShell window Run following commands following commands to setup HyperV.** 
+
+First, Switch to Elevated Privilege, 
+
+command Executed:
 
 ```
 .\e2e.ps1 elevate
 ```
 
-In New Elevated Shell as Administrator
+output:
+
+![image](https://user-images.githubusercontent.com/98005780/168749947-abcd8e07-40b1-4c00-9195-ee0c04da85d0.png)
+
+
+Now, In the New Elevated PowerShell as Administrator Execute the command below
+
+
+command Executed:
+
+
 ```
-.\e2e.ps1 -type hyperv
+.\e2e.ps1 hyperv
 ```
 
-<u>Output</u>
+output:
+
+![image](https://user-images.githubusercontent.com/98005780/168750330-257bee91-9be9-4285-ae25-1844ec70a6d1.png)
+
+
 
 ### 2.3 WSL2 & Kernel Update
 
