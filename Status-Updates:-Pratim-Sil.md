@@ -236,33 +236,43 @@ Output:
 
 **Step: [2.5.1] Bash Setup**
 
-<u>Command</u>
+Command:
 
 ```
 .\e2e.ps1 bash-it
 nix/assist.sh bash-setup
 ```
 
-<u>Output</u>
 
 **Step: [2.5.2] Docker hello-world**
-<u>Command</u>
+
+Now , Open Git Bash command prompt and Run the below command
+
+
+Command:
 
 ```
 docker run --rm hello-world
 ```
 
-<u>Output</u>
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/168805603-a47aed32-2ead-4a17-9675-daa5bb644127.png)
+
 
 **Step: [2.5.3] Docker speed-test**
 
-<u>Command</u>
+**Check the Speed of the Internet using docker**
+
+Command:
 
 ```
 MSYS_NO_PATHCONV=1  docker run --rm rajasoun/speedtest:0.1.0 "/go/bin/speedtest-go"
 ```
 
-<u>Output</u>
+Output:
+
+
 
 **Step: [2.5.4] Switch to Powershell**
 
