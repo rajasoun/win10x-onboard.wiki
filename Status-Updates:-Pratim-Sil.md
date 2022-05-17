@@ -169,6 +169,21 @@ output:
 
 ![image](https://user-images.githubusercontent.com/98005780/168750330-257bee91-9be9-4285-ae25-1844ec70a6d1.png)
 
+Restart Your computer
+
+--------------------------------------------------------------------------------------------------------------------
+
+**2. After Restarting Windows, search for Turn Windows features on or off in the Start Menu search bar and open it.**
+
+![image](https://user-images.githubusercontent.com/94919578/168418822-e423d865-cc27-4ae9-9c27-2dd12d615d4d.png)
+
+
+
+**3. In the Windows Features , Please check the check boxes before ```Hyper-V```, ```Virtual Machine Platform``` and ```Windows Hypervisor Platform``` (Highlighted in below image) . Then click OK. This will also take some time.**
+
+
+![image](https://user-images.githubusercontent.com/98005780/168799046-81f467c2-9a70-41b3-ac37-eeffcb4c32b5.png)
+
 
 
 ### 2.3 WSL2 & Kernel Update
