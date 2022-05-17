@@ -219,16 +219,17 @@ output:
 
 
 
-
-
-
-
-
 ### 2.4  Install Docker Desktop
 
 Install Docker Desktop & Launch It 
 
-<u>Output</u>
+**Installed Docker**
+
+
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/168803277-abe5919b-e5d9-4462-822a-bae9c3112450.png)
+
 
 
 ### 2.5  Test Docker Setup
