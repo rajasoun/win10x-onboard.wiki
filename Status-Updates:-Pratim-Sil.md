@@ -144,7 +144,7 @@ Output:
 
 First, Switch to Elevated Privilege, 
 
-command Executed:
+command:
 
 ```
 .\e2e.ps1 elevate
@@ -158,7 +158,7 @@ output:
 Now, In the New Elevated PowerShell as Administrator Execute the command below
 
 
-command Executed:
+command:
 
 
 ```
@@ -184,24 +184,45 @@ Restart Your computer
 
 ![image](https://user-images.githubusercontent.com/98005780/168799046-81f467c2-9a70-41b3-ac37-eeffcb4c32b5.png)
 
+Now, Restart is necessary.
 
 
 ### 2.3 WSL2 & Kernel Update
 
 **Step: [2.3] WSL2 & Kernel Update**
 
-<u>Command</u>
+**In PowerShell window Run following commands following commands to setup WSL, WSL2 Kernel Update**
+
+Switch to Elevated Previlage
+
+command:
 
 ```
 .\e2e.ps1 elevate
+
 ```
 
-In New Elevated Shell as Administrator
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/168800794-befa6e21-948c-4c26-b0c4-8d7f6c2e3f1c.png)
+
+
+Now, In the New Elevated Powershell as Administrator Run the below command to setup WSL, WSL2 Kernel Update
+
 ```
-.\e2e.ps1 -type wsl
+.\e2e.ps1 wsl
 ```
 
-<u>Output</u>
+output:
+
+![image](https://user-images.githubusercontent.com/98005780/168801957-bf70c43c-da6e-4dc0-84c7-908d53ec95fa.png)
+
+
+
+
+
+
+
 
 ### 2.4  Install Docker Desktop
 
