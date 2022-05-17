@@ -226,7 +226,7 @@ Now, Restart your computer.
 
 **1. Docker Test: Open Git Bash command prompt and Run the below command**
 
-command Executed:
+command:
 
 ```
 docker run --rm hello-world
