@@ -284,8 +284,6 @@ Command:
 exit
 ```
 
-Output:
-
 
 
 ## 3. Test 
