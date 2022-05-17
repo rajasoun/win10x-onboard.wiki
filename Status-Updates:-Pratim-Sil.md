@@ -272,17 +272,21 @@ MSYS_NO_PATHCONV=1  docker run --rm rajasoun/speedtest:0.1.0 "/go/bin/speedtest-
 
 Output:
 
+![image](https://user-images.githubusercontent.com/98005780/168806312-a86df61d-6c96-4ea0-b3ba-3213e0bfbae4.png)
+
 
 
 **Step: [2.5.4] Switch to Powershell**
 
-<u>Command</u>
+Command:
 
 ```
 exit
 ```
 
-<u>Output</u>
+Output:
+
+
 
 ## 3. Test 
 
@@ -290,48 +294,68 @@ exit
 
 **Step: [3.1.1] Workspace Tests**
 
-<u>Command</u>
+Command:
 
 ```
 .\e2e.ps1 apps-setup-test
 ```
 
-<u>Output</u>
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/168807162-e79c0b75-5dba-4644-8365-c3f14f682308.png)
+
 
 
 **Step: [3.1.2] Application Tests**
 
-<u>Command</u>
+After executing the below command it will Switch to Elevated Previlage
 
-```sh
+Command:
+
+```
 .\e2e.ps1 elevate
 ```
 
-In the New Elevated Powershell as Administrator
-```sh
+
+In the New Elevated PowerShell run the below command as Administrator
+
+
+```
 .\e2e.ps1 system-setup-test
+
 ```
 
-<u>Output</u>
+Output:
+
+
+![image](https://user-images.githubusercontent.com/98005780/168808428-f6d964bf-8058-4de3-a8d7-0c887802ca13.png)
+
+
+
 
 ### 3.2 ATDD Scripts 
 
 **Step: [3.2.1] Prerequisite Tests**
 
-<u>Command</u>
+Command:
 
 ```
 Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
 ```
 
-<u>Output</u>
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/168808812-b4ad2122-4dfc-4566-920e-025a97257d20.png)
 
 
-<u>Command</u> 
+Command:
 
 ```
 Invoke-Pester e2e.Tests.ps1 -Tag "apps"   -Output Detailed
 ```
 
-<u>Output</u>
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/168809097-bd58d6b2-4919-4e49-be7c-d00c7e3627f7.png)
+
 
