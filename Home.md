@@ -8,7 +8,7 @@ Laptop setup for Developer with Docker Desktop & Applications.
 | ------------------- | ----------- | -------------- | ------------------------- | ---------- | --------- |
 | [Ajit Kumar][11]    | macOS       | ✅             | ✅                         | ✅         | ✅        |
 | [Manu Hali][12]     | Windows     | ✅             | ✅                         | ✅         | ✅        |
-| [Pratim Sil][13]    | Windows     | ✅             | ❌                         | ❌         | ❌        |
+| [Pratim Sil][13]    | Windows     | ✅             | ✅                         | ✅         | ✅        |
 | [Rohini Gorige][14] | Windows     | ✅             | ✅                         | ✅         | ✅        |
 
 [1]: https://github.com/rajasoun/win10x-onboard#1-prerequisites-checks 
