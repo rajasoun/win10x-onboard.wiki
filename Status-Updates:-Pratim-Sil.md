@@ -303,20 +303,51 @@ Output:
 ![image](https://user-images.githubusercontent.com/98005780/169052912-bbddc995-702c-46f3-9166-2be331bec9e3.png)
 
 
-
 ## 3. Test 
 
 ### 3.1 TDD Scripts 
 
 **Step: [3.1.1] Workspace Tests**
 
-<u>Command</u>
+Command:
 
 ```
 .\e2e.ps1 apps-setup-test
 ```
 
-<u>Output</u>
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/169054173-71fd58d6-483f-402d-b220-f8a5956fe7e5.png)
+
+![image](https://user-images.githubusercontent.com/98005780/169054454-6f552e44-b819-44ac-acc7-bf904a65de01.png)
+
+
+**Switch to Elevated Previlage**
+
+Command:
+
+.\e2e.ps1 elevate
+
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/169056229-4703e96f-7869-4d7b-ad3e-8f75f35b1dd7.png)
+
+
+In the New Elevated PowerShell run the below command as Administrator,
+
+Command:
+
+```
+.\e2e.ps1 system-setup-test
+
+```
+
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/169056819-cc6622ec-9c89-4081-88b7-bad372a8179d.png)
+
+
+
 
 
 **Step: [3.1.2] Application Tests**
