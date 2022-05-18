@@ -112,26 +112,35 @@ Output:
 ![image](https://user-images.githubusercontent.com/98005780/169029572-c60cb43f-e896-4217-a6c2-1dbcbe392ca7.png)
 
 
-
 **Step: [2.1.2] Applications Setup**
 
-<u>Command</u>
+Command:
 
 ```
 .\e2e.ps1 apps
 ```
 
-<u>Output</u>
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/169031362-be1d9ca1-825a-4681-a592-aa6114e33887.png)
+
+![image](https://user-images.githubusercontent.com/98005780/169031523-6546187e-423e-48a2-9bcb-4f162579c92a.png)
+
+
 
 **Step: [2.1.3] Check Applications Setup**
 
-<u>Command</u>
+Command:
 
 ```
 .\e2e.ps1 apps-setup-test
 ```
 
-<u>Output</u>
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/169031856-e94964fa-51eb-415e-97db-b4918ec3bee2.png)
+
+
 
 ### 2.2 HyperV
 
