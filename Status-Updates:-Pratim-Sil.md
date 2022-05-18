@@ -234,6 +234,9 @@ Install Docker Desktop & Launch It
 
 Output:
 
+![image](https://user-images.githubusercontent.com/98005780/169044348-d0f94207-78ac-43e5-a9e5-a3cb7558be23.png)
+
+
 
 ### 2.5  Test Docker Setup
 
