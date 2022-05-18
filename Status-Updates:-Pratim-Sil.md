@@ -242,14 +242,18 @@ Output:
 
 **Step: [2.5.1] Bash Setup**
 
-<u>Command</u>
+
+Command:
 
 ```
 .\e2e.ps1 bash-it
 nix/assist.sh bash-setup
+
 ```
 
-<u>Output</u>
+Output:
+
+
 
 **Step: [2.5.2] Docker hello-world**
 <u>Command</u>
