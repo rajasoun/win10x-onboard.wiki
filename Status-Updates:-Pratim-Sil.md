@@ -191,23 +191,37 @@ Restart Your computer
 
 
 
-
 ### 2.3 WSL2 & Kernel Update
 
 **Step: [2.3] WSL2 & Kernel Update**
 
-<u>Command</u>
+**In PowerShell window Run following commands following commands to setup WSL, WSL2 Kernel Update**
+
+Switch to Elevated Previlage
+
+command:
 
 ```
 .\e2e.ps1 elevate
+
 ```
 
-In New Elevated Shell as Administrator
+Output:
+
+
+![image](https://user-images.githubusercontent.com/98005780/169037637-20cbd09a-3c51-4d1f-9dad-b7519a2ffde3.png)
+
+
+Now, In the New Elevated Powershell as Administrator Run the below command to setup WSL, WSL2 Kernel Update
+
 ```
-.\e2e.ps1 -type wsl
+.\e2e.ps1 wsl
 ```
 
-<u>Output</u>
+Output:
+
+
+
 
 ### 2.4  Install Docker Desktop
 
