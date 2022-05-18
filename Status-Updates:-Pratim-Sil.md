@@ -175,6 +175,10 @@ Output:
 
 ![image](https://user-images.githubusercontent.com/98005780/169032975-85cf4d3c-32d7-4d29-ba3c-f1ad682d350b.png)
 
+Restart Your computer
+
+--------------------------------------------------------------------------------------------------------------------------
+
 
 ### 2.3 WSL2 & Kernel Update
 
