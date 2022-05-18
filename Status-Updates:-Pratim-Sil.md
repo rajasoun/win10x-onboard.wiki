@@ -109,6 +109,9 @@ Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
 Output:
 
 
+![image](https://user-images.githubusercontent.com/98005780/169029572-c60cb43f-e896-4217-a6c2-1dbcbe392ca7.png)
+
+
 
 **Step: [2.1.2] Applications Setup**
 
