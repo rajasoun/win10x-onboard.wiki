@@ -6,20 +6,33 @@ Reference: [README](https://github.com/rajasoun/win10x-onboard/blob/main/README.
 
 **Step: [1.1] Windows Version**
 
-<u>Command</u>
+Command:
+
 ```
 Get-ComputerInfo | select WindowsProductName, WindowsVersion
 ```
-<u>Output</u>
+
+Output:
+
+
+![image](https://user-images.githubusercontent.com/98005780/169018700-f8999b8c-b0e9-4c7e-97a1-f7cad3f265b1.png)
+
 
 
 **Step: [1.2] HyperV is Enabled**
 
-<u>Command</u>
+
+Command:
+
 ```
 systeminfo /fo csv | ConvertFrom-Csv | select OS*, System*, Hotfix*,Hyper-V* | Format-List
+
 ```
-<u>Output</u>
+
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/169021264-47ff4f04-2226-4265-80ca-e46384865607.png)
+
 
 
 ## 2. Setup
@@ -28,17 +41,74 @@ systeminfo /fo csv | ConvertFrom-Csv | select OS*, System*, Hotfix*,Hyper-V* | F
 
 **Step: [2.1.1] Workspace**
 
-<u>Command</u>
+Command:
+
 ```
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope currentuser
+```
+
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/169021720-9daff6ad-1d3f-49c9-a1c8-eb08856a4941.png)
+
+
+
+Command:
+
+```
 iwr -useb https://raw.githubusercontent.com/rajasoun/win10x-onboard/main/e2e.ps1 | iex
+```
+
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/169022929-3b23f72a-0100-4d28-9403-694e0de5b91e.png)
+
+![image](https://user-images.githubusercontent.com/98005780/169023050-078d403e-42f4-4c77-8cbf-b36d39bbe3ee.png)
+
+
+
+Command:
+
+```
 cd ~\workspace
+```
+
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/169023348-7dee9b45-ba3f-4144-9e7e-3df8b2ee7abd.png)
+
+
+Command:
+
+```
 git clone https://github.com/rajasoun/win10x-onboard
+```
+
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/169023581-ca565d33-17a3-4088-abc8-e9a3322747ed.png)
+
+
+Command:
+
+```
 cd win10x-onboard
+```
+
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/169023696-6139bdb3-a911-42f9-b8ba-e8d4d77f16d1.png)
+
+
+Command:
+
+```
 Invoke-Pester src\lib\Workspace.Tests.ps1 -Output Detailed
 ```
 
-<u>Output</u>
+Output:
+
+
 
 **Step: [2.1.2] Applications Setup**
 
