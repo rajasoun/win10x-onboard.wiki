@@ -220,6 +220,8 @@ Now, In the New Elevated Powershell as Administrator Run the below command to se
 
 Output:
 
+![image](https://user-images.githubusercontent.com/98005780/169040141-23e2e9f5-e0cd-4071-bcf7-4a93f8c25360.png)
+
 
 
 
@@ -227,7 +229,10 @@ Output:
 
 Install Docker Desktop & Launch It 
 
-<u>Output</u>
+**Installed Docker**
+
+
+Output:
 
 
 ### 2.5  Test Docker Setup
