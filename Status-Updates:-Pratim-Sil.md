@@ -349,40 +349,29 @@ Output:
 
 
 
-
-**Step: [3.1.2] Application Tests**
-
-<u>Command</u>
-
-```sh
-.\e2e.ps1 elevate
-```
-
-In the New Elevated Powershell as Administrator
-```sh
-.\e2e.ps1 system-setup-test
-```
-
-<u>Output</u>
-
 ### 3.2 ATDD Scripts 
 
 **Step: [3.2.1] Prerequisite Tests**
 
-<u>Command</u>
+Command:
 
 ```
 Invoke-Pester e2e.Tests.ps1 -Tag "prerequisite"  -Output Detailed
 ```
 
-<u>Output</u>
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/169058247-bbe3402e-dac1-4b14-bfe2-33b9348d7f5e.png)
 
 
-<u>Command</u> 
+Command:
 
 ```
 Invoke-Pester e2e.Tests.ps1 -Tag "apps"   -Output Detailed
 ```
 
-<u>Output</u>
+Output:
+
+![image](https://user-images.githubusercontent.com/98005780/169058799-00ef8b03-1f97-4224-9093-46095b13fac1.png)
+
 
